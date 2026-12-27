@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
-import { Activity, AlertCircle, ArrowLeft, Globe, KeyRound, Shield, Stethoscope } from 'lucide-react';
+import { AlertCircle, ArrowLeft, Globe, KeyRound, Shield, Stethoscope } from 'lucide-react';
 import { useAuth } from '../contexts/AuthContext';
 import { getTranslations } from '../lib/i18n';
+import { BrandMark } from './BrandMark';
 
 const DEMO_CREDS = {
   admin_login: {
@@ -122,7 +123,7 @@ export function StaffLoginPage({ mode }: { mode: 'admin_login' | 'doctor_login' 
             </div>
             <div>
               <div className="flex items-center gap-1.5 text-xs font-semibold text-[#167D89]">
-                <Activity className="w-3.5 h-3.5" />
+                <BrandMark variant="bare" size="xs" />
                 <span>{t.brand}</span>
               </div>
               <h1 className="text-xl font-bold text-[#102A43] mt-0.5">

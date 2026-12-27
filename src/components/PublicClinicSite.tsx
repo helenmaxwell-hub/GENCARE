@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
-  Activity,
   AlertCircle,
   Calendar,
   CheckCircle2,
@@ -38,6 +37,7 @@ import { parsePublicSection, pushUrlPath, type PublicSection } from '../lib/rout
 import type { AttachedReportRef, DoctorProfile, PublicAppointment, SlotOption } from '../types';
 import { StatusText } from './StatusText';
 import { LandingFeaturesSection } from './LandingFeaturesSection';
+import { BrandMark } from './BrandMark';
 
 const DOCTOR_IMAGE_MAP: Record<string, string> = {
   doc_ayesha_tariq: docPortrait1,
@@ -426,9 +426,7 @@ export function PublicClinicSite() {
           }}
           className="flex items-center gap-2.5 shrink-0"
         >
-          <div className="w-8 h-8 rounded-lg bg-[#102A43] flex items-center justify-center">
-            <Activity className="w-4 h-4 text-white" />
-          </div>
+          <BrandMark variant="navy" size="sm" />
           <span className="font-bold text-[#102A43] tracking-tight text-base">{t.brand}</span>
         </a>
 
@@ -1352,9 +1350,7 @@ export function PublicClinicSite() {
         <div className="max-w-7xl mx-auto px-4 sm:px-8 py-12 grid md:grid-cols-12 gap-8">
           <div className="md:col-span-5 space-y-3">
             <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-lg bg-[#167D89] flex items-center justify-center">
-                <Activity className="w-4 h-4 text-white" />
-              </div>
+              <BrandMark variant="teal" size="sm" />
               <span className="font-bold text-lg tracking-tight">{t.brand}</span>
             </div>
             <p className="text-xs text-white/75 leading-relaxed max-w-sm">

@@ -1,0 +1,16 @@
+{
+  "name": "GENCARE — Clinical Genetics Management System",
+  "short_name": "GENCARE",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F7FA",
+  "theme_color": "#102A43",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

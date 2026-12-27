@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from 'react';
 import {
-  Activity,
   BarChart3,
   Calendar,
   Clock,
@@ -21,6 +20,7 @@ import {
 import { useAuth } from '../contexts/AuthContext';
 import { formatClinicClock, getTranslations } from '../lib/i18n';
 import type { NavRoute, StaffRole } from '../types';
+import { BrandMark } from './BrandMark';
 
 interface NavItem {
   route: NavRoute;
@@ -73,9 +73,7 @@ export function AppShell({
     <div className="flex flex-col h-full bg-[#102A43] text-white">
       <div className="h-16 px-5 flex items-center justify-between border-b border-white/10 shrink-0">
         <div className="flex items-center gap-2.5 min-w-0">
-          <div className="w-8 h-8 rounded-lg bg-[#167D89] flex items-center justify-center shrink-0">
-            <Activity className="w-4 h-4 text-white" />
-          </div>
+          <BrandMark variant="teal" size="sm" />
           <div className="min-w-0">
             <p className="text-base font-bold tracking-tight leading-none">{t.brand}</p>
             <p className="text-[11px] text-white/60 truncate mt-1">
