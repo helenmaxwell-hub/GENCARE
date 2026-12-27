@@ -182,7 +182,9 @@ export function DashboardPage({ onNavigate }: { onNavigate: (route: NavRoute) =>
           </button>
         ) : (
           <div className="bg-white border border-[#DCE4EC] rounded-xl p-5">
-            <p className="text-xs text-[#5B6B7C]">Total assigned bookings</p>
+            <p className="text-xs text-[#5B6B7C]">
+              {lang === 'ur' ? 'تفویض کردہ کل ملاقاتیں' : 'Total assigned bookings'}
+            </p>
             <p className="text-2xl font-bold text-[#102A43] mt-2 tabular-nums font-mono">
               {loading ? '—' : bookings.length}
             </p>
@@ -206,7 +208,9 @@ export function DashboardPage({ onNavigate }: { onNavigate: (route: NavRoute) =>
             <table className="w-full text-sm">
               <thead>
                 <tr className="bg-[#F5F7FA] border-b border-[#DCE4EC] text-xs text-[#5B6B7C]">
-                  <th className="text-start font-medium px-5 py-3">Ref & Date</th>
+                  <th className="text-start font-medium px-5 py-3">
+                    {lang === 'ur' ? 'ریفرنس اور تاریخ' : 'Ref & Date'}
+                  </th>
                   <th className="text-start font-medium px-4 py-3">{t.common.patient}</th>
                   <th className="text-start font-medium px-4 py-3">{t.common.doctor}</th>
                   <th className="text-start font-medium px-4 py-3">{t.common.status}</th>
@@ -223,7 +227,9 @@ export function DashboardPage({ onNavigate }: { onNavigate: (route: NavRoute) =>
                 {!loading && recentBookings.length === 0 && (
                   <tr>
                     <td colSpan={4} className="px-5 py-8 text-center text-[#5B6B7C]">
-                      No bookings yet. Public patient bookings will appear here automatically.
+                      {lang === 'ur'
+                        ? 'ابھی کوئی ملاقات درج نہیں۔ مریضوں کی آن لائن بکنگ یہاں خودکار طور پر ظاہر ہوگی۔'
+                        : 'No bookings yet. Public patient bookings will appear here automatically.'}
                     </td>
                   </tr>
                 )}

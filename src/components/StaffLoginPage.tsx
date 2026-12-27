@@ -161,14 +161,26 @@ export function StaffLoginPage({ mode }: { mode: 'admin_login' | 'doctor_login' 
             <div className="flex items-center justify-between gap-2">
               <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#102A43]">
                 <KeyRound className="w-3.5 h-3.5 text-[#167D89]" />
-                {preset.label}
+                {lang === 'ur'
+                  ? isAdmin
+                    ? 'سپر ایڈمن ٹیسٹ اکاؤنٹ'
+                    : 'ڈاکٹر ٹیسٹ اکاؤنٹ (ڈاکٹر عائشہ طارق)'
+                  : preset.label}
               </span>
-              <span className="text-[11px] text-[#5B6B7C]">Testing only</span>
+              <span className="text-[11px] text-[#5B6B7C]">
+                {lang === 'ur' ? 'صرف ٹیسٹ کے لیے' : 'Testing only'}
+              </span>
             </div>
 
             <div className="p-3 rounded-lg bg-[#EAF5F4] border border-[#BBDCD8] text-xs font-mono text-[#102A43] space-y-1">
-              <p>Email: {preset.email}</p>
-              <p>Password: {preset.password}</p>
+              <p>
+                {lang === 'ur' ? 'ای میل: ' : 'Email: '}
+                {preset.email}
+              </p>
+              <p>
+                {lang === 'ur' ? 'پاس ورڈ: ' : 'Password: '}
+                {preset.password}
+              </p>
             </div>
 
             <form onSubmit={handleDemoSubmit} className="space-y-2.5">
@@ -177,7 +189,7 @@ export function StaffLoginPage({ mode }: { mode: 'admin_login' | 'doctor_login' 
                 required
                 value={demoEmail}
                 onChange={(e) => setDemoEmail(e.target.value)}
-                placeholder="Demo email"
+                placeholder={lang === 'ur' ? 'ڈیمو ای میل' : 'Demo email'}
                 className="w-full px-3 py-2 text-xs border border-[#DCE4EC] rounded-lg font-mono"
               />
               <input
@@ -185,7 +197,7 @@ export function StaffLoginPage({ mode }: { mode: 'admin_login' | 'doctor_login' 
                 required
                 value={demoPassword}
                 onChange={(e) => setDemoPassword(e.target.value)}
-                placeholder="Demo password"
+                placeholder={lang === 'ur' ? 'ڈیمو پاس ورڈ' : 'Demo password'}
                 className="w-full px-3 py-2 text-xs border border-[#DCE4EC] rounded-lg font-mono"
               />
               <div className="grid grid-cols-2 gap-2">
@@ -194,7 +206,7 @@ export function StaffLoginPage({ mode }: { mode: 'admin_login' | 'doctor_login' 
                   disabled={demoBusy || signingIn}
                   className="py-2 px-3 text-xs font-medium text-[#102A43] border border-[#DCE4EC] bg-white rounded-lg hover:bg-[#F5F7FA] cursor-pointer disabled:opacity-60"
                 >
-                  {demoBusy ? t.common.loading : 'Sign in'}
+                  {demoBusy ? t.common.loading : lang === 'ur' ? 'سائن ان' : 'Sign in'}
                 </button>
                 <button
                   type="button"
@@ -202,7 +214,7 @@ export function StaffLoginPage({ mode }: { mode: 'admin_login' | 'doctor_login' 
                   onClick={() => void handleQuickDemo()}
                   className="py-2 px-3 text-xs font-semibold text-white bg-[#167D89] rounded-lg hover:bg-[#11626C] cursor-pointer disabled:opacity-60"
                 >
-                  Fill & enter
+                  {lang === 'ur' ? 'خودکار داخلہ' : 'Fill & enter'}
                 </button>
               </div>
             </form>

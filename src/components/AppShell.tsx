@@ -79,7 +79,7 @@ export function AppShell({
           <div className="min-w-0">
             <p className="text-base font-bold tracking-tight leading-none">{t.brand}</p>
             <p className="text-[11px] text-white/60 truncate mt-1">
-              {role === 'super_admin' ? 'Super Admin Portal' : 'Doctor Portal'}
+              {role === 'super_admin' ? t.auth.adminTitle : t.auth.doctorTitle}
             </p>
           </div>
         </div>
@@ -133,7 +133,8 @@ export function AppShell({
           <div className="min-w-0">
             <p className="text-sm font-medium text-white truncate">{displayName}</p>
             <p className="text-xs text-[#9FE0D7] truncate">
-              {t.roles[role]}{isDemoSession ? ' · Demo' : ''}
+              {t.roles[role]}
+              {isDemoSession ? (lang === 'ur' ? ' · ڈیمو' : ' · Demo') : ''}
             </p>
           </div>
         </div>

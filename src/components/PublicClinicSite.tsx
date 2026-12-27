@@ -715,19 +715,25 @@ export function PublicClinicSite() {
 
             <div className="grid sm:grid-cols-3 gap-4 bg-[#EAF5F4] rounded-xl p-5 border border-[#BBDCD8]">
               <div>
-                <p className="text-[11px] font-medium text-[#5B6B7C]">Reference Number</p>
+                <p className="text-[11px] font-medium text-[#5B6B7C]">
+                  {lang === 'ur' ? 'ریفرنس نمبر' : 'Reference Number'}
+                </p>
                 <p className="text-lg font-bold font-mono text-[#102A43] mt-0.5">
                   {confirmation.appointment.referenceNumber}
                 </p>
               </div>
               <div>
-                <p className="text-[11px] font-medium text-[#5B6B7C]">Date & Time ({timezone})</p>
+                <p className="text-[11px] font-medium text-[#5B6B7C]">
+                  {lang === 'ur' ? `تاریخ اور وقت (${timezone})` : `Date & Time (${timezone})`}
+                </p>
                 <p className="text-sm font-semibold font-mono text-[#102A43] mt-1 tabular-nums">
                   {formatClinicDate(confirmation.appointment.date, lang, timezone)} · {confirmation.appointment.startTime}
                 </p>
               </div>
               <div>
-                <p className="text-[11px] font-medium text-[#5B6B7C]">Doctor & Status</p>
+                <p className="text-[11px] font-medium text-[#5B6B7C]">
+                  {lang === 'ur' ? 'ڈاکٹر اور حیثیت' : 'Doctor & Status'}
+                </p>
                 <p className="text-sm font-semibold text-[#102A43] mt-0.5">{confirmation.appointment.doctorName}</p>
                 <div className="mt-1">
                   <StatusText
@@ -740,7 +746,9 @@ export function PublicClinicSite() {
 
             <div className="space-y-2">
               <label className="block text-xs font-medium text-[#5B6B7C]">
-                Private Appointment Management Link (keep confidential)
+                {lang === 'ur'
+                  ? 'ملاقات منظم کرنے کا نجی لنک (خفیہ رکھیں)'
+                  : 'Private Appointment Management Link (keep confidential)'}
               </label>
               <div className="flex flex-col sm:flex-row gap-2">
                 <input
@@ -758,11 +766,12 @@ export function PublicClinicSite() {
                   className="inline-flex items-center justify-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#102A43] rounded-lg hover:bg-[#1E3F5E] cursor-pointer whitespace-nowrap"
                 >
                   <Copy className="w-3.5 h-3.5" />
-                  {copiedLink ? 'Copied' : 'Copy link'}
+                  {copiedLink ? (lang === 'ur' ? 'کاپی ہو گیا' : 'Copied') : lang === 'ur' ? 'لنک کاپی کریں' : 'Copy link'}
                 </button>
               </div>
               <p className="text-[11px] text-[#5B6B7C]">
-                Access token: <span className="font-mono text-[#102A43]">{confirmation.accessToken}</span>
+                {lang === 'ur' ? 'رسائی ٹوکن: ' : 'Access token: '}
+                <span className="font-mono text-[#102A43]">{confirmation.accessToken}</span>
               </p>
             </div>
 
@@ -770,17 +779,21 @@ export function PublicClinicSite() {
               <AlertCircle className="w-4 h-4 text-[#167D89] shrink-0 mt-0.5" />
               <div>
                 <p className="font-semibold text-[#102A43]">
-                  WhatsApp Notification Status:{' '}
+                  {lang === 'ur' ? 'واٹس ایپ اطلاع کی صورتحال: ' : 'WhatsApp Notification Status: '}
                   <span className="font-mono">{confirmation.notificationStatus}</span>
                 </p>
                 {confirmation.notificationStatus === 'not_configured' && (
                   <p className="text-[#5B6B7C] mt-0.5">
-                    Automated WhatsApp delivery is not yet connected on this clinic server. Please keep your reference number and private link saved directly.
+                    {lang === 'ur'
+                      ? 'اس کلینک سرور پر خودکار واٹس ایپ سروس ابھی منسلک نہیں ہے۔ براہ کرم اپنا ریفرنس نمبر اور نجی لنک محفوظ رکھیں۔'
+                      : 'Automated WhatsApp delivery is not yet connected on this clinic server. Please keep your reference number and private link saved directly.'}
                   </p>
                 )}
                 {confirmation.notificationStatus === 'consent_not_given' && (
                   <p className="text-[#5B6B7C] mt-0.5">
-                    You opted out of WhatsApp updates. No WhatsApp message was sent.
+                    {lang === 'ur'
+                      ? 'آپ نے واٹس ایپ اپ ڈیٹس سے معذرت کی ہے۔ کوئی پیغام نہیں بھیجا گیا۔'
+                      : 'You opted out of WhatsApp updates. No WhatsApp message was sent.'}
                   </p>
                 )}
                 {confirmation.notificationNote && confirmation.notificationStatus === 'failed' && (
@@ -805,7 +818,7 @@ export function PublicClinicSite() {
                 }}
                 className="px-4 py-2 text-sm font-medium text-[#102A43] border border-[#DCE4EC] bg-white rounded-lg hover:bg-[#EAF5F4] cursor-pointer"
               >
-                Book another appointment
+                {lang === 'ur' ? 'ایک اور ملاقات بک کریں' : 'Book another appointment'}
               </button>
               <a
                 href="/manage"
@@ -816,7 +829,7 @@ export function PublicClinicSite() {
                 }}
                 className="px-4 py-2 text-sm font-medium text-white bg-[#167D89] rounded-lg hover:bg-[#11626C]"
               >
-                Manage this appointment
+                {lang === 'ur' ? 'اس ملاقات کا انتظام کریں' : 'Manage this appointment'}
               </a>
             </div>
           </div>
@@ -942,17 +955,21 @@ export function PublicClinicSite() {
               </h3>
               <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
                 <div>
-                  <label className="block text-xs font-medium text-[#5B6B7C] mb-1">Full Name *</label>
+                  <label className="block text-xs font-medium text-[#5B6B7C] mb-1">
+                    {lang === 'ur' ? 'مکمل نام *' : 'Full Name *'}
+                  </label>
                   <input
                     required
                     value={fullName}
                     onChange={(e) => setFullName(e.target.value)}
-                    placeholder="Patient full name"
+                    placeholder={lang === 'ur' ? 'مریض کا مکمل نام' : 'Patient full name'}
                     className="w-full px-3 py-2 text-sm border border-[#DCE4EC] rounded-lg"
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-medium text-[#5B6B7C] mb-1">Mobile Number (WhatsApp) *</label>
+                  <label className="block text-xs font-medium text-[#5B6B7C] mb-1">
+                    {lang === 'ur' ? 'موبائل نمبر (واٹس ایپ) *' : 'Mobile Number (WhatsApp) *'}
+                  </label>
                   <input
                     required
                     value={mobile}
@@ -962,7 +979,9 @@ export function PublicClinicSite() {
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-medium text-[#5B6B7C] mb-1">Email (optional)</label>
+                  <label className="block text-xs font-medium text-[#5B6B7C] mb-1">
+                    {lang === 'ur' ? 'ای میل (اختیاری)' : 'Email (optional)'}
+                  </label>
                   <input
                     type="email"
                     value={email}
@@ -972,7 +991,9 @@ export function PublicClinicSite() {
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-medium text-[#5B6B7C] mb-1">Date of Birth (optional)</label>
+                  <label className="block text-xs font-medium text-[#5B6B7C] mb-1">
+                    {lang === 'ur' ? 'تاریخ پیدائش (اختیاری)' : 'Date of Birth (optional)'}
+                  </label>
                   <input
                     type="date"
                     value={dateOfBirth}
@@ -981,24 +1002,28 @@ export function PublicClinicSite() {
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-medium text-[#5B6B7C] mb-1">Sex (optional)</label>
+                  <label className="block text-xs font-medium text-[#5B6B7C] mb-1">
+                    {lang === 'ur' ? 'جنس (اختیاری)' : 'Sex (optional)'}
+                  </label>
                   <select
                     value={sex}
                     onChange={(e) => setSex(e.target.value as typeof sex)}
                     className="w-full px-3 py-2 text-sm border border-[#DCE4EC] rounded-lg bg-white"
                   >
-                    <option value="undisclosed">Prefer not to say</option>
-                    <option value="female">Female</option>
-                    <option value="male">Male</option>
-                    <option value="other">Other</option>
+                    <option value="undisclosed">{lang === 'ur' ? 'ظاہر نہیں کرنا' : 'Prefer not to say'}</option>
+                    <option value="female">{lang === 'ur' ? 'خاتون' : 'Female'}</option>
+                    <option value="male">{lang === 'ur' ? 'مرد' : 'Male'}</option>
+                    <option value="other">{lang === 'ur' ? 'دیگر' : 'Other'}</option>
                   </select>
                 </div>
                 <div>
-                  <label className="block text-xs font-medium text-[#5B6B7C] mb-1">Referred By (optional)</label>
+                  <label className="block text-xs font-medium text-[#5B6B7C] mb-1">
+                    {lang === 'ur' ? 'ریفرل (اختیاری)' : 'Referred By (optional)'}
+                  </label>
                   <input
                     value={referralSource}
                     onChange={(e) => setReferralSource(e.target.value)}
-                    placeholder="Self / Physician name"
+                    placeholder={lang === 'ur' ? 'خود / ڈاکٹر کا نام' : 'Self / Physician name'}
                     className="w-full px-3 py-2 text-sm border border-[#DCE4EC] rounded-lg"
                   />
                 </div>
@@ -1006,42 +1031,50 @@ export function PublicClinicSite() {
 
               <div className="grid sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-xs font-medium text-[#5B6B7C] mb-1">Reason for Visit (optional)</label>
+                  <label className="block text-xs font-medium text-[#5B6B7C] mb-1">
+                    {lang === 'ur' ? 'ملاقات کا مقصد (اختیاری)' : 'Reason for Visit (optional)'}
+                  </label>
                   <textarea
                     rows={2}
                     value={reason}
                     onChange={(e) => setReason(e.target.value)}
-                    placeholder="Briefly describe your consultation goal..."
+                    placeholder={lang === 'ur' ? 'مشاورت کی مختصر وجہ بیان کریں...' : 'Briefly describe your consultation goal...'}
                     className="w-full px-3 py-2 text-sm border border-[#DCE4EC] rounded-lg resize-none"
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-medium text-[#5B6B7C] mb-1">Relevant Medical History (optional)</label>
+                  <label className="block text-xs font-medium text-[#5B6B7C] mb-1">
+                    {lang === 'ur' ? 'متعلقہ طبی تاریخ (اختیاری)' : 'Relevant Medical History (optional)'}
+                  </label>
                   <textarea
                     rows={2}
                     value={medicalHistory}
                     onChange={(e) => setMedicalHistory(e.target.value)}
-                    placeholder="Prior diagnoses or relevant symptoms..."
+                    placeholder={lang === 'ur' ? 'پہلے کی تشخیص یا متعلقہ علامات...' : 'Prior diagnoses or relevant symptoms...'}
                     className="w-full px-3 py-2 text-sm border border-[#DCE4EC] rounded-lg resize-none"
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-medium text-[#5B6B7C] mb-1">Family History (optional)</label>
+                  <label className="block text-xs font-medium text-[#5B6B7C] mb-1">
+                    {lang === 'ur' ? 'خاندانی طبی تاریخ (اختیاری)' : 'Family History (optional)'}
+                  </label>
                   <textarea
                     rows={2}
                     value={familyHistory}
                     onChange={(e) => setFamilyHistory(e.target.value)}
-                    placeholder="Any inherited conditions in close relatives..."
+                    placeholder={lang === 'ur' ? 'قریبی رشتہ داروں میں کوئی موروثی کیفیت...' : 'Any inherited conditions in close relatives...'}
                     className="w-full px-3 py-2 text-sm border border-[#DCE4EC] rounded-lg resize-none"
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-medium text-[#5B6B7C] mb-1">Prior Genetic Testing (optional)</label>
+                  <label className="block text-xs font-medium text-[#5B6B7C] mb-1">
+                    {lang === 'ur' ? 'سابقہ جینیاتی ٹیسٹ (اختیاری)' : 'Prior Genetic Testing (optional)'}
+                  </label>
                   <textarea
                     rows={2}
                     value={priorGeneticTesting}
                     onChange={(e) => setPriorGeneticTesting(e.target.value)}
-                    placeholder="Karyotype, microarray, exome, carrier panel..."
+                    placeholder={lang === 'ur' ? 'کیریو ٹائپ، مائیکرو ارے، ایکزوم، کیریئر پینل...' : 'Karyotype, microarray, exome, carrier panel...'}
                     className="w-full px-3 py-2 text-sm border border-[#DCE4EC] rounded-lg resize-none"
                   />
                 </div>
@@ -1050,18 +1083,31 @@ export function PublicClinicSite() {
               {/* Optional Report Upload */}
               <div className="p-4 rounded-xl bg-[#F5F7FA] border border-[#DCE4EC] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <div className="text-xs">
-                  <p className="font-medium text-[#102A43]">Attach Prior Medical / Genetic Report (optional)</p>
-                  <p className="text-[#5B6B7C] mt-0.5">PDF, PNG, JPEG, or WEBP up to 10 MB. Stored privately for clinician review only.</p>
+                  <p className="font-medium text-[#102A43]">
+                    {lang === 'ur' ? 'سابقہ طبی / جینیاتی رپورٹ منسلک کریں (اختیاری)' : 'Attach Prior Medical / Genetic Report (optional)'}
+                  </p>
+                  <p className="text-[#5B6B7C] mt-0.5">
+                    {lang === 'ur'
+                      ? '۱۰ ایم بی تک کی PDF، PNG، JPEG یا WEBP فائل۔ صرف مجاز ڈاکٹرز کے لیے محفوظ رکھی جاتی ہے۔'
+                      : 'PDF, PNG, JPEG, or WEBP up to 10 MB. Stored privately for clinician review only.'}
+                  </p>
                   {uploadedFile && (
                     <p className="text-[#159B78] font-medium mt-1 flex items-center gap-1">
                       <FileText className="w-3.5 h-3.5" />
-                      Attached: {uploadedFile.fileName}
+                      {lang === 'ur' ? 'منسلک فائل: ' : 'Attached: '}
+                      {uploadedFile.fileName}
                     </p>
                   )}
                 </div>
                 <label className="inline-flex items-center gap-2 px-3.5 py-2 text-xs font-medium text-[#102A43] bg-white border border-[#DCE4EC] rounded-lg hover:bg-[#EAF5F4] cursor-pointer shrink-0">
                   <Upload className="w-3.5 h-3.5 text-[#167D89]" />
-                  <span>{uploadingFile ? 'Uploading...' : uploadedFile ? 'Replace file' : 'Choose file'}</span>
+                  <span>
+                    {uploadingFile
+                      ? lang === 'ur' ? 'اپلوڈ ہو رہا ہے...' : 'Uploading...'
+                      : uploadedFile
+                        ? lang === 'ur' ? 'فائل تبدیل کریں' : 'Replace file'
+                        : lang === 'ur' ? 'فائل منتخب کریں' : 'Choose file'}
+                  </span>
                   <input
                     type="file"
                     accept="application/pdf,image/png,image/jpeg,image/webp"
@@ -1083,7 +1129,9 @@ export function PublicClinicSite() {
                   className="mt-0.5"
                 />
                 <span>
-                  I consent to receiving non-sensitive appointment status and reminder messages via WhatsApp on the mobile number provided above.
+                  {lang === 'ur'
+                    ? 'میں فراہم کردہ نمبر پر واٹس ایپ کے ذریعے ملاقات کی حیثیت اور یاددہانی کے غیر حساس پیغامات موصول کرنے پر رضامند ہوں۔'
+                    : 'I consent to receiving non-sensitive appointment status and reminder messages via WhatsApp on the mobile number provided above.'}
                 </span>
               </label>
               <label className="flex items-start gap-2.5">
@@ -1095,7 +1143,9 @@ export function PublicClinicSite() {
                   className="mt-0.5"
                 />
                 <span>
-                  I confirm the details provided are accurate and understand my records are kept strictly confidential by authorized clinical staff. *
+                  {lang === 'ur'
+                    ? 'میں تصدیق کرتا ہوں کہ فراہم کردہ معلومات درست ہیں اور سمجھتا ہوں کہ میرا ریکارڈ صرف مجاز کلینیکل اسٹاف کے پاس مکمل رازداری سے محفوظ رکھا جائے گا۔ *'
+                    : 'I confirm the details provided are accurate and understand my records are kept strictly confidential by authorized clinical staff. *'}
                 </span>
               </label>
 
@@ -1103,11 +1153,11 @@ export function PublicClinicSite() {
                 <p className="text-xs text-[#5B6B7C]">
                   {selectedService && (
                     <>
-                      Estimated fee:{' '}
+                      {lang === 'ur' ? 'متوقع فیس: ' : 'Estimated fee: '}
                       <strong className="font-mono text-[#102A43]">{formatCurrency(selectedService.feePkr, currency)}</strong> ·{' '}
                       {publicConfig?.requireApproval
-                        ? 'Confirmed after clinic desk approval'
-                        : 'Instant confirmation'}
+                        ? lang === 'ur' ? 'کلینک ڈیسک کی منظوری کے بعد تصدیق' : 'Confirmed after clinic desk approval'
+                        : lang === 'ur' ? 'فوری تصدیق' : 'Instant confirmation'}
                     </>
                   )}
                 </p>
@@ -1143,14 +1193,14 @@ export function PublicClinicSite() {
               required
               value={lookupRef}
               onChange={(e) => setLookupRef(e.target.value)}
-              placeholder="Reference # (e.g. GC-2026-12345)"
+              placeholder={lang === 'ur' ? 'ریفرنس نمبر (مثلاً GC-2026-12345)' : 'Reference # (e.g. GC-2026-12345)'}
               className="sm:col-span-4 px-3 py-2.5 text-sm border border-[#DCE4EC] rounded-lg bg-white font-mono"
             />
             <input
               required
               value={lookupToken}
               onChange={(e) => setLookupToken(e.target.value)}
-              placeholder="Private access token"
+              placeholder={lang === 'ur' ? 'نجی رسائی ٹوکن' : 'Private access token'}
               className="sm:col-span-5 px-3 py-2.5 text-sm border border-[#DCE4EC] rounded-lg bg-white font-mono"
             />
             <button
@@ -1159,7 +1209,7 @@ export function PublicClinicSite() {
               className="sm:col-span-3 inline-flex items-center justify-center gap-2 px-4 py-2.5 text-sm font-semibold text-white bg-[#102A43] rounded-lg hover:bg-[#1E3F5E] cursor-pointer disabled:opacity-60"
             >
               <Search className="w-4 h-4" />
-              {lookupBusy ? t.common.loading : 'Find visit'}
+              {lookupBusy ? t.common.loading : lang === 'ur' ? 'ملاقات تلاش کریں' : 'Find visit'}
             </button>
           </form>
 
@@ -1191,7 +1241,9 @@ export function PublicClinicSite() {
 
               {managedAppt.attachedReportRefs.length > 0 && (
                 <div className="pt-4 border-t border-[#DCE4EC] space-y-2">
-                  <p className="text-xs font-semibold text-[#102A43]">Attached Reports</p>
+                  <p className="text-xs font-semibold text-[#102A43]">
+                    {lang === 'ur' ? 'منسلک رپورٹس' : 'Attached Reports'}
+                  </p>
                   <div className="flex flex-wrap gap-2">
                     {managedAppt.attachedReportRefs.map((rep) => (
                       <button
@@ -1217,13 +1269,15 @@ export function PublicClinicSite() {
                 <div className="grid md:grid-cols-2 gap-5 pt-4 border-t border-[#DCE4EC]">
                   <div className="space-y-2.5">
                     <label className="block text-xs font-semibold text-[#102A43]">
-                      Add Pre-Visit Notes or Upload Another Report
+                      {lang === 'ur'
+                        ? 'مشاورت سے پہلے نوٹس شامل کریں یا رپورٹ منسلک کریں'
+                        : 'Add Pre-Visit Notes or Upload Another Report'}
                     </label>
                     <textarea
                       rows={2}
                       value={extraInfo}
                       onChange={(e) => setExtraInfo(e.target.value)}
-                      placeholder="Notes for your doctor..."
+                      placeholder={lang === 'ur' ? 'ڈاکٹر کے لیے نوٹس...' : 'Notes for your doctor...'}
                       className="w-full px-3 py-2 text-xs border border-[#DCE4EC] rounded-lg"
                     />
                     <div className="flex flex-wrap gap-2">
@@ -1232,11 +1286,13 @@ export function PublicClinicSite() {
                         onClick={() => void handleUpdateInfo(null)}
                         className="px-3.5 py-2 text-xs font-medium text-white bg-[#102A43] rounded-lg hover:bg-[#1E3F5E] cursor-pointer"
                       >
-                        Save notes
+                        {lang === 'ur' ? 'نوٹس محفوظ کریں' : 'Save notes'}
                       </button>
                       <label className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-medium text-[#102A43] border border-[#DCE4EC] bg-white rounded-lg hover:bg-[#EAF5F4] cursor-pointer">
                         <Upload className="w-3.5 h-3.5 text-[#167D89]" />
-                        {manageUploading ? 'Uploading...' : 'Attach report'}
+                        {manageUploading
+                          ? lang === 'ur' ? 'اپلوڈ ہو رہا ہے...' : 'Uploading...'
+                          : lang === 'ur' ? 'رپورٹ منسلک کریں' : 'Attach report'}
                         <input
                           type="file"
                           className="sr-only"
@@ -1249,7 +1305,7 @@ export function PublicClinicSite() {
 
                   <form onSubmit={handleRescheduleRequest} className="space-y-2.5">
                     <label className="block text-xs font-semibold text-[#102A43]">
-                      Request Reschedule or Cancel
+                      {lang === 'ur' ? 'وقت تبدیلی کی درخواست یا منسوخی' : 'Request Reschedule or Cancel'}
                     </label>
                     <div className="grid grid-cols-2 gap-2">
                       <input
@@ -1273,14 +1329,14 @@ export function PublicClinicSite() {
                         type="submit"
                         className="px-3.5 py-2 text-xs font-medium text-white bg-[#167D89] rounded-lg hover:bg-[#11626C] cursor-pointer"
                       >
-                        Request reschedule
+                        {lang === 'ur' ? 'وقت تبدیل کریں' : 'Request reschedule'}
                       </button>
                       <button
                         type="button"
                         onClick={() => void handleCancelManaged()}
                         className="px-3.5 py-2 text-xs font-medium text-[#DC2626] border border-[#FECACA] bg-[#FEF2F2] rounded-lg hover:bg-[#FEE2E2] cursor-pointer"
                       >
-                        Cancel appointment
+                        {lang === 'ur' ? 'ملاقات منسوخ کریں' : 'Cancel appointment'}
                       </button>
                     </div>
                   </form>

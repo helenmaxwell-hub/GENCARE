@@ -222,6 +222,49 @@ export function LandingFeaturesSection({
             </div>
           </div>
 
+          {/* Clear Role Distinction: What Is the Public Website vs. Staff Tool */}
+          <div className="grid md:grid-cols-3 gap-6 border-y border-[#DCE4EC] py-6">
+            <div className="space-y-1.5">
+              <p className="text-xs font-semibold text-[#167D89]">
+                {lang === 'ur' ? 'عوامی ویب سائٹ · لاگ ان کے بغیر' : 'Public Website · No Login'}
+              </p>
+              <h3 className="text-sm font-semibold text-[#102A43]">
+                {lang === 'ur' ? 'مریضوں اور خاندانوں کے لیے' : 'For patients & families'}
+              </h3>
+              <p className="text-xs text-[#5B6B7C] leading-relaxed">
+                {lang === 'ur'
+                  ? 'خدمات دیکھیں، وقت بک کریں، لیب رپورٹ منسلک کریں اور اپنے ریفرنس لنک سے ملاقات منظم کریں۔'
+                  : 'Browse services, book live slots, attach prior reports, and manage visits with a private reference link.'}
+              </p>
+            </div>
+            <div className="space-y-1.5 md:border-s md:border-[#DCE4EC] md:ps-6">
+              <p className="text-xs font-semibold text-[#167D89]">
+                {lang === 'ur' ? 'ڈاکٹر پورٹل · /doctor' : 'Doctor Portal · /doctor'}
+              </p>
+              <h3 className="text-sm font-semibold text-[#102A43]">
+                {lang === 'ur' ? 'کلینیکل جینیٹسسٹس اور کونسلرز کے لیے' : 'For geneticists & counselors'}
+              </h3>
+              <p className="text-xs text-[#5B6B7C] leading-relaxed">
+                {lang === 'ur'
+                  ? 'ملاقاتیں دیکھیں، خاندانی شجرہ نسب بنائیں، رپورٹس کا جائزہ لیں اور مشاورت کے نوٹس و فالو اپ محفوظ کریں۔'
+                  : 'Review assigned visits, build pedigrees, inspect private lab reports, record consultations, and track follow-ups.'}
+              </p>
+            </div>
+            <div className="space-y-1.5 md:border-s md:border-[#DCE4EC] md:ps-6">
+              <p className="text-xs font-semibold text-[#167D89]">
+                {lang === 'ur' ? 'سپر ایڈمن پورٹل · /admin' : 'Super Admin Portal · /admin'}
+              </p>
+              <h3 className="text-sm font-semibold text-[#102A43]">
+                {lang === 'ur' ? 'کلینک کے انتظامی سربراہ کے لیے' : 'For clinic administrators'}
+              </h3>
+              <p className="text-xs text-[#5B6B7C] leading-relaxed">
+                {lang === 'ur'
+                  ? 'ڈاکٹرز کے اکاؤنٹس، بکنگ قواعد، واٹس ایپ MCP ٹیمپلیٹس، ڈیلیوری لاگز اور سیکیورٹی آڈٹ ٹریل منظم کریں۔'
+                  : 'Manage doctor accounts, booking policies, WhatsApp MCP templates, delivery logs, and full audit history.'}
+              </p>
+            </div>
+          </div>
+
           {/* Highlighted In-Session Capability: Spotting Unusual Patterns */}
           <div className="bg-[#102A43] text-white rounded-2xl p-6 sm:p-8 lg:p-10 grid lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-8 space-y-3">
