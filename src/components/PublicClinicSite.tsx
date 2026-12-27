@@ -37,6 +37,7 @@ import { formatClinicDate, formatCurrency, getTranslations } from '../lib/i18n';
 import { parsePublicSection, pushUrlPath, type PublicSection } from '../lib/routes';
 import type { AttachedReportRef, DoctorProfile, PublicAppointment, SlotOption } from '../types';
 import { StatusText } from './StatusText';
+import { LandingFeaturesSection } from './LandingFeaturesSection';
 
 const DOCTOR_IMAGE_MAP: Record<string, string> = {
   doc_ayesha_tariq: docPortrait1,
@@ -433,12 +434,22 @@ export function PublicClinicSite() {
 
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-[#5B6B7C]">
           <a
+            href="/features"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection('features');
+            }}
+            className="hover:text-[#102A43] transition-colors whitespace-nowrap shrink-0"
+          >
+            {t.landing.navFeatures}
+          </a>
+          <a
             href="/services"
             onClick={(e) => {
               e.preventDefault();
               scrollToSection('services');
             }}
-            className="hover:text-[#102A43] transition-colors whitespace-nowrap"
+            className="hover:text-[#102A43] transition-colors whitespace-nowrap shrink-0"
           >
             {t.landing.navServices}
           </a>
@@ -448,7 +459,7 @@ export function PublicClinicSite() {
               e.preventDefault();
               scrollToSection('doctors');
             }}
-            className="hover:text-[#102A43] transition-colors whitespace-nowrap"
+            className="hover:text-[#102A43] transition-colors whitespace-nowrap shrink-0"
           >
             {t.landing.navDoctors}
           </a>
@@ -458,7 +469,7 @@ export function PublicClinicSite() {
               e.preventDefault();
               scrollToSection('book');
             }}
-            className="hover:text-[#167D89] transition-colors whitespace-nowrap"
+            className="hover:text-[#167D89] transition-colors whitespace-nowrap shrink-0"
           >
             {t.landing.navBook}
           </a>
@@ -468,19 +479,9 @@ export function PublicClinicSite() {
               e.preventDefault();
               scrollToSection('manage');
             }}
-            className="hover:text-[#102A43] transition-colors whitespace-nowrap"
+            className="hover:text-[#102A43] transition-colors whitespace-nowrap shrink-0"
           >
             {t.landing.navManage}
-          </a>
-          <a
-            href="/contact"
-            onClick={(e) => {
-              e.preventDefault();
-              scrollToSection('contact');
-            }}
-            className="hover:text-[#102A43] transition-colors whitespace-nowrap"
-          >
-            {t.landing.navContact}
           </a>
         </nav>
 
@@ -541,7 +542,7 @@ export function PublicClinicSite() {
             <p className="text-xs font-semibold uppercase tracking-wider text-[#167D89]">
               {t.landing.eyebrow}
             </p>
-            <h1 className="text-3xl sm:text-5xl font-bold text-[#102A43] tracking-tight leading-[1.12]">
+            <h1 className="text-3xl sm:text-5xl font-bold text-[#102A43] tracking-tight leading-[1.12] text-balance">
               {t.landing.headline}
             </h1>
             <p className="text-base text-[#5B6B7C] leading-relaxed max-w-xl">
@@ -554,7 +555,7 @@ export function PublicClinicSite() {
                   e.preventDefault();
                   scrollToSection('book');
                 }}
-                className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-[#167D89] rounded-xl hover:bg-[#11626C] transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-[#167D89] rounded-xl hover:bg-[#11626C] transition-colors whitespace-nowrap"
               >
                 <Calendar className="w-4 h-4" />
                 {t.landing.ctaPrimary}
@@ -565,7 +566,7 @@ export function PublicClinicSite() {
                   e.preventDefault();
                   scrollToSection('manage');
                 }}
-                className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-[#102A43] bg-[#F5F7FA] border border-[#DCE4EC] rounded-xl hover:bg-[#EAF5F4] transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-[#102A43] bg-[#F5F7FA] border border-[#DCE4EC] rounded-xl hover:bg-[#EAF5F4] transition-colors whitespace-nowrap"
               >
                 <Search className="w-4 h-4" />
                 {t.landing.ctaSecondary}
@@ -583,12 +584,16 @@ export function PublicClinicSite() {
               <img
                 src={heroBannerImg}
                 alt="GENCARE Clinical Genetics consultation room"
+                referrerPolicy="no-referrer"
                 className="w-full h-full object-cover"
               />
             </div>
           </div>
         </div>
       </section>
+
+      {/* Bilingual Features Showcase & Coming Soon Roadmap */}
+      <LandingFeaturesSection lang={lang} onBookClick={() => scrollToSection('book')} />
 
       {/* Services Section */}
       <section id="services" className="max-w-7xl mx-auto w-full px-4 sm:px-8 py-16">
@@ -646,6 +651,7 @@ export function PublicClinicSite() {
                   <img
                     src={getDoctorImage(doc)}
                     alt={doc.fullName}
+                    referrerPolicy="no-referrer"
                     className="w-full h-full object-cover object-top"
                   />
                 </div>
@@ -1341,7 +1347,39 @@ export function PublicClinicSite() {
             >
               {t.landing.doctorPortal} →
             </button>
-            <p className="text-[11px] text-white/50 pt-3">
+            <div className="flex flex-wrap gap-x-4 gap-y-1 pt-3 text-white/70">
+              <a
+                href="/features"
+                onClick={(e) => {
+                  e.preventDefault();
+                  scrollToSection('features');
+                }}
+                className="hover:text-white transition-colors"
+              >
+                {t.landing.navFeatures}
+              </a>
+              <a
+                href="/coming-soon"
+                onClick={(e) => {
+                  e.preventDefault();
+                  scrollToSection('coming-soon');
+                }}
+                className="hover:text-white transition-colors"
+              >
+                {lang === 'ur' ? 'جلد آ رہا ہے' : 'Coming soon'}
+              </a>
+              <a
+                href="/contact"
+                onClick={(e) => {
+                  e.preventDefault();
+                  scrollToSection('contact');
+                }}
+                className="hover:text-white transition-colors"
+              >
+                {t.landing.navContact}
+              </a>
+            </div>
+            <p className="text-[11px] text-white/50 pt-1">
               Hours: {publicConfig?.workingStartHour || '09:00'} – {publicConfig?.workingEndHour || '17:00'} ({timezone})
             </p>
           </div>

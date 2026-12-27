@@ -1,6 +1,6 @@
 import type { NavRoute, PortalTarget } from '../types';
 
-export type PublicSection = 'top' | 'services' | 'doctors' | 'book' | 'manage' | 'contact';
+export type PublicSection = 'top' | 'features' | 'coming-soon' | 'services' | 'doctors' | 'book' | 'manage' | 'contact';
 
 export const STAFF_ROUTE_PATHS: Partial<Record<NavRoute, string>> = {
   dashboard: '/dashboard',
@@ -36,6 +36,9 @@ const PATH_TO_STAFF_ROUTE: Record<string, NavRoute> = {
 
 const PATH_TO_PUBLIC_SECTION: Record<string, PublicSection> = {
   '/': 'top',
+  '/features': 'features',
+  '/coming-soon': 'coming-soon',
+  '/roadmap': 'coming-soon',
   '/services': 'services',
   '/doctors': 'doctors',
   '/book': 'book',
@@ -70,7 +73,15 @@ export function parsePublicSection(pathname: string, hash: string): PublicSectio
     return PATH_TO_PUBLIC_SECTION[p];
   }
   const h = hash.toLowerCase().replace(/^#/, '');
-  if (h === 'services' || h === 'doctors' || h === 'book' || h === 'manage' || h === 'contact') {
+  if (
+    h === 'features' ||
+    h === 'coming-soon' ||
+    h === 'services' ||
+    h === 'doctors' ||
+    h === 'book' ||
+    h === 'manage' ||
+    h === 'contact'
+  ) {
     return h;
   }
   return null;
