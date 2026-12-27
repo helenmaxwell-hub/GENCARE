@@ -1,0 +1,334 @@
+{
+  "config": {
+    "clinicName": "GENCARE Clinical Genetics Centre",
+    "clinicNameUr": "جین کیئر کلینیکل جینیات سینٹر",
+    "taglineEn": "Specialist genetic evaluation, counseling, and family pedigree care.",
+    "taglineUr": "ماہرانہ جینیاتی تشخیص، کونسلنگ اور خاندانی شجرہ نسب کی نگہداشت۔",
+    "timezone": "Asia/Karachi",
+    "currency": "PKR",
+    "address": "Clifton Medical District, Block 4, Karachi, Pakistan",
+    "phone": "+92 21 3580 4100",
+    "whatsappSenderNumber": "+1 555 004 9904",
+    "email": "appointments@gencare.pk",
+    "minAdvanceBookingHours": 2,
+    "maxAdvanceBookingDays": 60,
+    "allowSameDayBooking": true,
+    "requireApproval": true,
+    "cancellationHoursBefore": 6,
+    "rescheduleHoursBefore": 6,
+    "defaultDurationMin": 30,
+    "defaultBufferMin": 10,
+    "workingStartHour": "09:00",
+    "workingEndHour": "17:00",
+    "workingDays": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat"
+    ],
+    "holidays": [
+      "2026-03-23",
+      "2026-08-14",
+      "2026-12-25"
+    ],
+    "reminderHoursBefore": 24,
+    "defaultLanguage": "en",
+    "retentionDays": 365,
+    "updatedAt": "2026-12-27T12:11:22.835Z"
+  },
+  "services": [
+    {
+      "id": "srv_initial",
+      "nameEn": "Initial Clinical Genetics Consultation",
+      "nameUr": "ابتدائی کلینیکل جینیات مشاورت",
+      "durationMin": 40,
+      "feePkr": 6500,
+      "descriptionEn": "Comprehensive personal and family history evaluation with clinical assessment.",
+      "descriptionUr": "ذاتی اور خاندانی طبی تاریخ کا تفصیلی جائزہ اور کلینیکل مشاورت۔",
+      "active": true
+    },
+    {
+      "id": "srv_counseling",
+      "nameEn": "Genetic & Carrier Counseling",
+      "nameUr": "جینیاتی اور کیریئر کونسلنگ",
+      "durationMin": 45,
+      "feePkr": 4000,
+      "descriptionEn": "Bilingual pre-marital, prenatal, and inherited condition counseling sessions.",
+      "descriptionUr": "انگریزی اور اردو میں شادی سے پہلے، پری نیٹل اور موروثی امراض کی کونسلنگ۔",
+      "active": true
+    },
+    {
+      "id": "srv_report_review",
+      "nameEn": "Genetic Lab Report Review",
+      "nameUr": "جینیاتی لیب رپورٹ کا جائزہ",
+      "durationMin": 30,
+      "feePkr": 5000,
+      "descriptionEn": "Clinician review of karyotype, microarray, exome, or molecular genetic reports.",
+      "descriptionUr": "کیریوٹائپ، مائیکرو ارے، ایگزوم یا مالیکیولر رپورٹس کا ڈاکٹر سے جائزہ۔",
+      "active": true
+    },
+    {
+      "id": "srv_follow_up",
+      "nameEn": "Follow-up Consultation",
+      "nameUr": "فالو اپ ملاقات",
+      "durationMin": 20,
+      "feePkr": 3500,
+      "descriptionEn": "Review ongoing investigation results and clinician-approved next steps.",
+      "descriptionUr": "زیر التوا ٹیسٹ کے نتائج اور اگلے مراحل پر تبادلہ خیال۔",
+      "active": true
+    }
+  ],
+  "doctors": [
+    {
+      "id": "doc_ayesha_tariq",
+      "email": "dr.ayesha@gencare.pk",
+      "fullName": "Dr. Ayesha Tariq",
+      "fullNameUr": "ڈاکٹر عائشہ طارق",
+      "specialty": "Clinical Genetics & Dysmorphology",
+      "specialtyUr": "کلینیکل جینیات اور بچوں کے موروثی امراض",
+      "credentials": "MBBS, FCPS, Fellowship Clinical Genetics",
+      "bio": "Leads hereditary pediatric evaluations, metabolic disorders, and three-generation pedigree reviews.",
+      "feePkr": 6500,
+      "consultationDurationMin": 40,
+      "bufferMin": 10,
+      "photoUrl": "/src/assets/images/doctor_portrait_1_1798368678616.jpg",
+      "workingDays": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "startHour": "09:30",
+      "endHour": "16:30",
+      "breakStart": "13:00",
+      "breakEnd": "14:00",
+      "leaveDates": [],
+      "active": true,
+      "canManageOwnAvailability": true,
+      "createdAt": "2026-12-27T12:11:22.835Z",
+      "updatedAt": "2026-12-27T12:11:22.835Z"
+    },
+    {
+      "id": "doc_salman_qureshi",
+      "email": "dr.salman@gencare.pk",
+      "fullName": "Dr. Salman Qureshi",
+      "fullNameUr": "ڈاکٹر سلمان قریشی",
+      "specialty": "Molecular & Cancer Genetics",
+      "specialtyUr": "مالیکیولر اور کینسر جینیات",
+      "credentials": "MBBS, PhD Molecular Genetics, ABMG",
+      "bio": "Specializes in hereditary cancer syndromes, carrier screening, and molecular report interpretation.",
+      "feePkr": 7500,
+      "consultationDurationMin": 30,
+      "bufferMin": 10,
+      "photoUrl": "/src/assets/images/doctor_portrait_2_1798368678396.jpg",
+      "workingDays": [
+        "mon",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ],
+      "startHour": "10:00",
+      "endHour": "17:00",
+      "breakStart": "13:30",
+      "breakEnd": "14:15",
+      "leaveDates": [],
+      "active": true,
+      "canManageOwnAvailability": true,
+      "createdAt": "2026-12-27T12:11:22.835Z",
+      "updatedAt": "2026-12-27T12:11:22.835Z"
+    },
+    {
+      "id": "doc_hina_raza",
+      "email": "hina.raza@gencare.pk",
+      "fullName": "Dr. Hina Raza",
+      "fullNameUr": "ڈاکٹر حنا رضا",
+      "specialty": "Prenatal & Reproductive Genetics",
+      "specialtyUr": "پری نیٹل اور تولیدی جینیات",
+      "credentials": "MSc Genetic Counseling, Certified Specialist",
+      "bio": "Provides compassionate bilingual counseling, consanguinity education, and family follow-up care.",
+      "feePkr": 4000,
+      "consultationDurationMin": 45,
+      "bufferMin": 10,
+      "photoUrl": "/src/assets/images/counselor_portrait_1_1798368679050.jpg",
+      "workingDays": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "sat"
+      ],
+      "startHour": "09:00",
+      "endHour": "16:00",
+      "breakStart": "13:00",
+      "breakEnd": "13:45",
+      "leaveDates": [],
+      "active": true,
+      "canManageOwnAvailability": true,
+      "createdAt": "2026-12-27T12:11:22.835Z",
+      "updatedAt": "2026-12-27T12:11:22.835Z"
+    }
+  ],
+  "patients": [],
+  "appointments": [],
+  "holds": [],
+  "whatsappConfig": {
+    "enabled": true,
+    "providerMode": "mcp_webhook",
+    "mcpEndpointConfigured": true,
+    "apiTokenConfigured": true,
+    "senderNumber": "+1 555 004 9904",
+    "adminAlertNumber": "",
+    "reminderHoursBefore": 24,
+    "retryLimit": 3,
+    "updatedAt": "2026-12-27T12:11:22.835Z"
+  },
+  "templates": [
+    {
+      "id": "tpl_booking_received",
+      "eventType": "booking_received",
+      "labelEn": "Appointment Booking Received",
+      "enabled": true,
+      "bodyEn": "GENCARE: Your booking request ({{ref}}) with {{doctor}} on {{date}} at {{time}} (PKT) has been received. Manage your visit using your secure link.",
+      "bodyUr": "جین کیئر: آپ کی ملاقات کی درخواست ({{ref}}) {{doctor}} کے ساتھ مورخہ {{date}} بوقت {{time}} موصول ہو گئی ہے۔"
+    },
+    {
+      "id": "tpl_booking_confirmed",
+      "eventType": "booking_confirmed",
+      "labelEn": "Appointment Confirmed",
+      "enabled": true,
+      "bodyEn": "GENCARE: Confirmed! Appointment {{ref}} with {{doctor}} is set for {{date}} at {{time}} (Asia/Karachi). Please bring prior lab reports if available.",
+      "bodyUr": "جین کیئر: تصدیق شدہ! ملاقات {{ref}} {{doctor}} کے ساتھ {{date}} بوقت {{time}} طے ہے۔"
+    },
+    {
+      "id": "tpl_booking_rejected",
+      "eventType": "booking_rejected",
+      "labelEn": "Appointment Declined",
+      "enabled": true,
+      "bodyEn": "GENCARE: Your requested slot ({{ref}}) could not be confirmed. Please contact the clinic desk or choose another available time.",
+      "bodyUr": "جین کیئر: آپ کا منتخب وقت ({{ref}}) دستیاب نہیں ہو سکا۔ براہ کرم نیا وقت منتخب کریں۔"
+    },
+    {
+      "id": "tpl_booking_rescheduled",
+      "eventType": "booking_rescheduled",
+      "labelEn": "Appointment Rescheduled",
+      "enabled": true,
+      "bodyEn": "GENCARE: Appointment {{ref}} has been rescheduled with {{doctor}} to {{date}} at {{time}} (PKT).",
+      "bodyUr": "جین کیئر: ملاقات {{ref}} کا نیا وقت {{date}} بوقت {{time}} مقرر کر دیا گیا ہے۔"
+    },
+    {
+      "id": "tpl_booking_cancelled",
+      "eventType": "booking_cancelled",
+      "labelEn": "Appointment Cancelled",
+      "enabled": true,
+      "bodyEn": "GENCARE: Appointment {{ref}} scheduled for {{date}} at {{time}} has been cancelled.",
+      "bodyUr": "جین کیئر: ملاقات {{ref}} ({{date}} {{time}}) منسوخ کر دی گئی ہے۔"
+    },
+    {
+      "id": "tpl_upcoming_reminder",
+      "eventType": "upcoming_reminder",
+      "labelEn": "Upcoming Appointment Reminder",
+      "enabled": true,
+      "bodyEn": "GENCARE Reminder: Appointment {{ref}} with {{doctor}} is tomorrow at {{time}} (PKT). Arrive 15 minutes early.",
+      "bodyUr": "جین کیئر یاددہانی: کل {{time}} بجے {{doctor}} کے ساتھ آپ کی ملاقات ({{ref}}) ہے۔"
+    },
+    {
+      "id": "tpl_follow_up_reminder",
+      "eventType": "follow_up_reminder",
+      "labelEn": "Follow-up Reminder",
+      "enabled": true,
+      "bodyEn": "GENCARE: A follow-up check-in is due for reference {{ref}}. Please view your secure link for instructions.",
+      "bodyUr": "جین کیئر: آپ کا فالو اپ ({{ref}}) زیر التوا ہے۔ تفصیلات کے لیے محفوظ لنک دیکھیں۔"
+    },
+    {
+      "id": "tpl_document_request",
+      "eventType": "document_request",
+      "labelEn": "Additional Document Request",
+      "enabled": true,
+      "bodyEn": "GENCARE: Please upload prior laboratory or referral documents before your visit ({{ref}}) via your secure link.",
+      "bodyUr": "جین کیئر: براہ کرم ملاقات ({{ref}}) سے پہلے سابقہ لیب رپورٹس محفوظ لنک کے ذریعے اپلوڈ کریں۔"
+    },
+    {
+      "id": "tpl_doctor_assignment",
+      "eventType": "doctor_new_assignment",
+      "labelEn": "Doctor New Appointment Alert",
+      "enabled": true,
+      "bodyEn": "GENCARE Staff: New appointment {{ref}} assigned for {{date}} at {{time}}.",
+      "bodyUr": "جین کیئر اسٹاف: نئی ملاقات {{ref}} مورخہ {{date}} بوقت {{time}} تفویض ہوئی ہے۔"
+    },
+    {
+      "id": "tpl_admin_alert",
+      "eventType": "admin_alert",
+      "labelEn": "Super Admin Operational Alert",
+      "enabled": true,
+      "bodyEn": "GENCARE Admin: Update recorded for appointment {{ref}} ({{date}} {{time}}).",
+      "bodyUr": "جین کیئر ایڈمن: ملاقات {{ref}} میں اپڈیٹ ریکارڈ ہوئی ہے۔"
+    }
+  ],
+  "notificationLogs": [],
+  "auditLogs": [
+    {
+      "id": "aud_3916fda26692",
+      "actorEmail": "admin.demo@gencare.pk",
+      "actorRole": "super_admin",
+      "action": "demo_staff_login",
+      "resourceType": "auth",
+      "resourceId": "demo_super_admin",
+      "summary": "Signed in using testing/demo credentials",
+      "createdAt": "2026-12-27T12:31:39.368Z"
+    },
+    {
+      "id": "aud_9b32f336093d",
+      "actorEmail": "dr.ayesha@gencare.pk",
+      "actorRole": "doctor",
+      "action": "demo_staff_login",
+      "resourceType": "auth",
+      "resourceId": "demo_dr_ayesha",
+      "summary": "Signed in using testing/demo credentials",
+      "createdAt": "2026-12-27T12:31:39.331Z"
+    },
+    {
+      "id": "aud_61027d5729c0",
+      "actorEmail": "admin.demo@gencare.pk",
+      "actorRole": "super_admin",
+      "action": "demo_staff_login",
+      "resourceType": "auth",
+      "resourceId": "demo_super_admin",
+      "summary": "Signed in using testing/demo credentials",
+      "createdAt": "2026-12-27T12:30:54.802Z"
+    },
+    {
+      "id": "aud_ad88eeb2bda4",
+      "actorEmail": "admin.demo@gencare.pk",
+      "actorRole": "super_admin",
+      "action": "demo_staff_login",
+      "resourceType": "auth",
+      "resourceId": "demo_super_admin",
+      "summary": "Signed in using testing/demo credentials",
+      "createdAt": "2026-12-27T12:30:45.707Z"
+    },
+    {
+      "id": "aud_ce686138666c",
+      "actorEmail": "admin.demo@gencare.pk",
+      "actorRole": "super_admin",
+      "action": "demo_staff_login",
+      "resourceType": "auth",
+      "resourceId": "demo_super_admin",
+      "summary": "Signed in using testing/demo credentials",
+      "createdAt": "2026-12-27T12:29:50.832Z"
+    },
+    {
+      "id": "aud_b4364e865851",
+      "actorEmail": "admin.demo@gencare.pk",
+      "actorRole": "super_admin",
+      "action": "demo_staff_login",
+      "resourceType": "auth",
+      "resourceId": "demo_super_admin",
+      "summary": "Signed in using testing/demo credentials",
+      "createdAt": "2026-12-27T12:12:22.080Z"
+    }
+  ]
+}

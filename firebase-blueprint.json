@@ -1,0 +1,400 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "Authenticated user account and clinic role assignment.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "maxLength": 200 },
+        "displayName": { "type": "string", "maxLength": 120 },
+        "role": { "type": "string", "enum": ["super_admin", "geneticist", "counselor", "receptionist", "patient"] },
+        "status": { "type": "string", "enum": ["active", "suspended"] },
+        "preferredLanguage": { "type": "string", "enum": ["en", "ur"] },
+        "phone": { "type": "string", "maxLength": 40 },
+        "photoURL": { "type": "string", "maxLength": 500 },
+        "linkedPatientId": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "displayName", "role", "status", "preferredLanguage", "createdAt", "updatedAt"]
+    },
+    "Clinician": {
+      "title": "Clinician",
+      "description": "Public directory profile for clinical geneticists and genetic counselors.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "userId": { "type": "string", "maxLength": 128 },
+        "fullName": { "type": "string", "maxLength": 120 },
+        "fullNameUr": { "type": "string", "maxLength": 140 },
+        "role": { "type": "string", "enum": ["geneticist", "counselor"] },
+        "specialty": { "type": "string", "maxLength": 160 },
+        "specialtyUr": { "type": "string", "maxLength": 180 },
+        "credentials": { "type": "string", "maxLength": 200 },
+        "bio": { "type": "string", "maxLength": 800 },
+        "feePkr": { "type": "number" },
+        "consultationDurationMin": { "type": "number" },
+        "bufferMin": { "type": "number" },
+        "photoUrl": { "type": "string", "maxLength": 500 },
+        "workingDays": { "type": "array" },
+        "startHour": { "type": "string", "maxLength": 10 },
+        "endHour": { "type": "string", "maxLength": 10 },
+        "leaveDates": { "type": "array" },
+        "active": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "fullName", "role", "specialty", "feePkr", "consultationDurationMin", "bufferMin", "startHour", "endHour", "active", "createdAt", "updatedAt"]
+    },
+    "ClinicSettings": {
+      "title": "ClinicSettings",
+      "description": "Clinic-wide scheduling, timezone, notification, and localization settings.",
+      "type": "object",
+      "properties": {
+        "clinicName": { "type": "string", "maxLength": 120 },
+        "clinicNameUr": { "type": "string", "maxLength": 140 },
+        "timezone": { "type": "string", "maxLength": 64 },
+        "currency": { "type": "string", "maxLength": 10 },
+        "address": { "type": "string", "maxLength": 300 },
+        "phone": { "type": "string", "maxLength": 40 },
+        "email": { "type": "string", "maxLength": 160 },
+        "minAdvanceBookingHours": { "type": "number" },
+        "maxAdvanceBookingDays": { "type": "number" },
+        "defaultDurationMin": { "type": "number" },
+        "defaultBufferMin": { "type": "number" },
+        "workingStartHour": { "type": "string", "maxLength": 10 },
+        "workingEndHour": { "type": "string", "maxLength": 10 },
+        "workingDays": { "type": "array" },
+        "holidays": { "type": "array" },
+        "requireApproval": { "type": "boolean" },
+        "emailEnabled": { "type": "boolean" },
+        "smsEnabled": { "type": "boolean" },
+        "whatsappEnabled": { "type": "boolean" },
+        "reminderHoursBefore": { "type": "number" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["clinicName", "timezone", "currency", "minAdvanceBookingHours", "maxAdvanceBookingDays", "defaultDurationMin", "defaultBufferMin", "workingStartHour", "workingEndHour", "updatedAt"]
+    },
+    "Patient": {
+      "title": "Patient",
+      "description": "Patient demographic, consent, referral, and administrative registration record.",
+      "type": "object",
+      "properties": {
+        "mrn": { "type": "string", "maxLength": 40, "pattern": "^[A-Z0-9\\-]+$" },
+        "ownerUserId": { "type": "string", "maxLength": 128 },
+        "fullName": { "type": "string", "maxLength": 120 },
+        "dateOfBirth": { "type": "string", "maxLength": 20 },
+        "gender": { "type": "string", "enum": ["female", "male", "other", "undisclosed"] },
+        "phone": { "type": "string", "maxLength": 40 },
+        "email": { "type": "string", "maxLength": 200 },
+        "address": { "type": "string", "maxLength": 300 },
+        "emergencyContactName": { "type": "string", "maxLength": 120 },
+        "emergencyContactPhone": { "type": "string", "maxLength": 40 },
+        "preferredLanguage": { "type": "string", "enum": ["en", "ur"] },
+        "referralSource": { "type": "string", "maxLength": 200 },
+        "assignedClinicianId": { "type": "string", "maxLength": 128 },
+        "consentSigned": { "type": "boolean" },
+        "consentVersion": { "type": "string", "maxLength": 40 },
+        "bloodGroup": { "type": "string", "maxLength": 10 },
+        "medicalSummary": { "type": "string", "maxLength": 1500 },
+        "priority": { "type": "string", "enum": ["routine", "priority", "urgent_review"] },
+        "missingDocuments": { "type": "array" },
+        "duplicateReviewFlag": { "type": "boolean" },
+        "mergedIntoPatientId": { "type": "string", "maxLength": 128 },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["mrn", "fullName", "dateOfBirth", "gender", "phone", "preferredLanguage", "consentSigned", "priority", "createdBy", "createdAt", "updatedAt"]
+    },
+    "Appointment": {
+      "title": "Appointment",
+      "description": "Scheduled clinical genetics appointment with atomic slot protection.",
+      "type": "object",
+      "properties": {
+        "patientId": { "type": "string", "maxLength": 128 },
+        "patientName": { "type": "string", "maxLength": 120 },
+        "patientUserId": { "type": "string", "maxLength": 128 },
+        "clinicianId": { "type": "string", "maxLength": 128 },
+        "clinicianName": { "type": "string", "maxLength": 120 },
+        "type": { "type": "string", "enum": ["initial", "counseling", "report_review", "follow_up"] },
+        "date": { "type": "string", "maxLength": 20 },
+        "startTime": { "type": "string", "maxLength": 10 },
+        "endTime": { "type": "string", "maxLength": 10 },
+        "durationMin": { "type": "number" },
+        "slotKey": { "type": "string", "maxLength": 180, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "status": { "type": "string", "enum": ["scheduled", "confirmed", "checked_in", "in_consultation", "completed", "cancelled", "no_show", "rescheduled"] },
+        "priority": { "type": "string", "enum": ["routine", "priority", "urgent_review"] },
+        "feePkr": { "type": "number" },
+        "reason": { "type": "string", "maxLength": 600 },
+        "preConsultSummary": { "type": "string", "maxLength": 2000 },
+        "missingDocsFlag": { "type": "boolean" },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["patientId", "patientName", "clinicianId", "clinicianName", "type", "date", "startTime", "endTime", "durationMin", "slotKey", "status", "priority", "feePkr", "createdBy", "createdAt", "updatedAt"]
+    },
+    "AppointmentSlot": {
+      "title": "AppointmentSlot",
+      "description": "Unique slot lock document preventing concurrent double booking.",
+      "type": "object",
+      "properties": {
+        "appointmentId": { "type": "string", "maxLength": 128 },
+        "clinicianId": { "type": "string", "maxLength": 128 },
+        "date": { "type": "string", "maxLength": 20 },
+        "startTime": { "type": "string", "maxLength": 10 },
+        "status": { "type": "string", "enum": ["booked", "held"] },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["appointmentId", "clinicianId", "date", "startTime", "status", "createdBy", "createdAt", "updatedAt"]
+    },
+    "WaitlistEntry": {
+      "title": "WaitlistEntry",
+      "description": "Waiting list entry eligible for smart appointment recovery when slots cancel.",
+      "type": "object",
+      "properties": {
+        "patientId": { "type": "string", "maxLength": 128 },
+        "patientName": { "type": "string", "maxLength": 120 },
+        "patientUserId": { "type": "string", "maxLength": 128 },
+        "clinicianId": { "type": "string", "maxLength": 128 },
+        "clinicianName": { "type": "string", "maxLength": 120 },
+        "appointmentType": { "type": "string", "enum": ["initial", "counseling", "report_review", "follow_up"] },
+        "preferredDate": { "type": "string", "maxLength": 20 },
+        "priority": { "type": "string", "enum": ["routine", "priority"] },
+        "status": { "type": "string", "enum": ["waiting", "offered", "accepted", "expired", "removed"] },
+        "offeredSlotDate": { "type": "string", "maxLength": 20 },
+        "offeredSlotTime": { "type": "string", "maxLength": 10 },
+        "notes": { "type": "string", "maxLength": 500 },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["patientId", "patientName", "clinicianId", "clinicianName", "appointmentType", "priority", "status", "createdBy", "createdAt", "updatedAt"]
+    },
+    "FamilyMember": {
+      "title": "FamilyMember",
+      "description": "Structured family pedigree member linked to a patient record.",
+      "type": "object",
+      "properties": {
+        "patientId": { "type": "string", "maxLength": 128 },
+        "patientUserId": { "type": "string", "maxLength": 128 },
+        "name": { "type": "string", "maxLength": 120 },
+        "relation": { "type": "string", "maxLength": 60 },
+        "generation": { "type": "string", "enum": ["I", "II", "III", "IV"] },
+        "sex": { "type": "string", "enum": ["M", "F", "U"] },
+        "status": { "type": "string", "enum": ["affected", "unaffected", "carrier", "unknown"] },
+        "deceased": { "type": "boolean" },
+        "birthYear": { "type": "string", "maxLength": 10 },
+        "condition": { "type": "string", "maxLength": 200 },
+        "branch": { "type": "string", "enum": ["maternal", "paternal", "proband", "spouse", "descendant"] },
+        "consanguineous": { "type": "boolean" },
+        "isProband": { "type": "boolean" },
+        "verificationSource": { "type": "string", "enum": ["patient_reported", "clinically_verified"] },
+        "notes": { "type": "string", "maxLength": 500 },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["patientId", "name", "relation", "generation", "sex", "status", "deceased", "branch", "consanguineous", "isProband", "verificationSource", "createdBy", "createdAt", "updatedAt"]
+    },
+    "GeneticReport": {
+      "title": "GeneticReport",
+      "description": "Metadata and verification status for uploaded genetic and laboratory reports.",
+      "type": "object",
+      "properties": {
+        "patientId": { "type": "string", "maxLength": 128 },
+        "patientName": { "type": "string", "maxLength": 120 },
+        "patientUserId": { "type": "string", "maxLength": 128 },
+        "title": { "type": "string", "maxLength": 180 },
+        "category": { "type": "string", "enum": ["molecular", "chromosomal", "carrier_screening", "lab_result", "referral", "prior_investigation"] },
+        "laboratoryName": { "type": "string", "maxLength": 160 },
+        "reportDate": { "type": "string", "maxLength": 20 },
+        "fileName": { "type": "string", "maxLength": 200 },
+        "fileType": { "type": "string", "maxLength": 80 },
+        "fileSizeBytes": { "type": "number" },
+        "storageRef": { "type": "string", "maxLength": 200 },
+        "verificationStatus": { "type": "string", "enum": ["pending_review", "clinician_reviewed"] },
+        "clinicalNotes": { "type": "string", "maxLength": 1500 },
+        "reviewedBy": { "type": "string", "maxLength": 120 },
+        "uploadedBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["patientId", "patientName", "title", "category", "fileName", "fileType", "fileSizeBytes", "verificationStatus", "uploadedBy", "createdAt", "updatedAt"]
+    },
+    "Consultation": {
+      "title": "Consultation",
+      "description": "Structured clinical consultation and genetic counseling documentation (restricted from receptionists).",
+      "type": "object",
+      "properties": {
+        "patientId": { "type": "string", "maxLength": 128 },
+        "patientName": { "type": "string", "maxLength": 120 },
+        "patientUserId": { "type": "string", "maxLength": 128 },
+        "appointmentId": { "type": "string", "maxLength": 128 },
+        "clinicianId": { "type": "string", "maxLength": 128 },
+        "clinicianName": { "type": "string", "maxLength": 120 },
+        "consultationDate": { "type": "string", "maxLength": 20 },
+        "chiefComplaint": { "type": "string", "maxLength": 500 },
+        "presentingHistory": { "type": "string", "maxLength": 2000 },
+        "medicalHistory": { "type": "string", "maxLength": 1500 },
+        "familyHistorySummary": { "type": "string", "maxLength": 1500 },
+        "clinicalExamination": { "type": "string", "maxLength": 1500 },
+        "investigations": { "type": "string", "maxLength": 1500 },
+        "clinicalAssessment": { "type": "string", "maxLength": 1500 },
+        "counselingNotes": { "type": "string", "maxLength": 2000 },
+        "managementPlan": { "type": "string", "maxLength": 1500 },
+        "referralInfo": { "type": "string", "maxLength": 600 },
+        "followUpInstructionsEn": { "type": "string", "maxLength": 1500 },
+        "followUpInstructionsUr": { "type": "string", "maxLength": 1800 },
+        "status": { "type": "string", "enum": ["draft", "signed", "amended"] },
+        "amendmentLog": { "type": "array" },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["patientId", "patientName", "clinicianName", "consultationDate", "chiefComplaint", "status", "createdBy", "createdAt", "updatedAt"]
+    },
+    "FollowUp": {
+      "title": "FollowUp",
+      "description": "Clinical follow-up task and pending investigation tracker.",
+      "type": "object",
+      "properties": {
+        "patientId": { "type": "string", "maxLength": 128 },
+        "patientName": { "type": "string", "maxLength": 120 },
+        "patientUserId": { "type": "string", "maxLength": 128 },
+        "assignedToName": { "type": "string", "maxLength": 120 },
+        "title": { "type": "string", "maxLength": 200 },
+        "taskType": { "type": "string", "enum": ["report_review", "investigation", "appointment", "counseling", "patient_instruction"] },
+        "dueDate": { "type": "string", "maxLength": 20 },
+        "status": { "type": "string", "enum": ["pending", "in_progress", "completed", "overdue"] },
+        "notes": { "type": "string", "maxLength": 600 },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["patientId", "patientName", "assignedToName", "title", "taskType", "dueDate", "status", "createdBy", "createdAt", "updatedAt"]
+    },
+    "Notification": {
+      "title": "Notification",
+      "description": "Non-sensitive clinic notification log across in-app, email, SMS, and WhatsApp channels.",
+      "type": "object",
+      "properties": {
+        "recipientUserId": { "type": "string", "maxLength": 128 },
+        "recipientName": { "type": "string", "maxLength": 120 },
+        "channel": { "type": "string", "enum": ["in_app", "email", "sms", "whatsapp"] },
+        "eventType": { "type": "string", "enum": ["registration", "booking_confirmation", "reminder", "rescheduled", "cancelled", "missing_document", "follow_up", "instruction"] },
+        "title": { "type": "string", "maxLength": 180 },
+        "message": { "type": "string", "maxLength": 600 },
+        "status": { "type": "string", "enum": ["queued", "sent", "read"] },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["recipientName", "channel", "eventType", "title", "message", "status", "createdBy", "createdAt", "updatedAt"]
+    },
+    "Invoice": {
+      "title": "Invoice",
+      "description": "Clinic billing ledger separated from clinical genetics permissions; never stores card details.",
+      "type": "object",
+      "properties": {
+        "invoiceNumber": { "type": "string", "maxLength": 40, "pattern": "^[A-Z0-9\\-]+$" },
+        "patientId": { "type": "string", "maxLength": 128 },
+        "patientName": { "type": "string", "maxLength": 120 },
+        "patientUserId": { "type": "string", "maxLength": 128 },
+        "appointmentId": { "type": "string", "maxLength": 128 },
+        "serviceDescription": { "type": "string", "maxLength": 200 },
+        "consultationFeePkr": { "type": "number" },
+        "additionalChargesPkr": { "type": "number" },
+        "discountPkr": { "type": "number" },
+        "totalPkr": { "type": "number" },
+        "paidPkr": { "type": "number" },
+        "paymentMethod": { "type": "string", "enum": ["cash", "bank_transfer", "card_pos", "easypaisa", "jazzcash", "pending"] },
+        "status": { "type": "string", "enum": ["unpaid", "partial", "paid", "refunded"] },
+        "refundAmountPkr": { "type": "number" },
+        "notes": { "type": "string", "maxLength": 400 },
+        "createdBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["invoiceNumber", "patientId", "patientName", "serviceDescription", "consultationFeePkr", "additionalChargesPkr", "discountPkr", "totalPkr", "paidPkr", "paymentMethod", "status", "createdBy", "createdAt", "updatedAt"]
+    },
+    "AuditLog": {
+      "title": "AuditLog",
+      "description": "Append-only audit trail for sensitive clinic actions and access changes.",
+      "type": "object",
+      "properties": {
+        "actorUid": { "type": "string", "maxLength": 128 },
+        "actorEmail": { "type": "string", "maxLength": 200 },
+        "actorRole": { "type": "string", "maxLength": 40 },
+        "action": { "type": "string", "maxLength": 80 },
+        "resourceType": { "type": "string", "maxLength": 60 },
+        "resourceId": { "type": "string", "maxLength": 128 },
+        "summary": { "type": "string", "maxLength": 400 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["actorUid", "actorEmail", "actorRole", "action", "resourceType", "resourceId", "summary", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/User" },
+      "description": "Authenticated users and role assignments."
+    },
+    "/clinicians/{clinicianId}": {
+      "schema": { "$ref": "#/entities/Clinician" },
+      "description": "Public directory of clinical geneticists and counselors."
+    },
+    "/clinicSettings/{settingId}": {
+      "schema": { "$ref": "#/entities/ClinicSettings" },
+      "description": "Global clinic configuration (document ID: default)."
+    },
+    "/patients/{patientId}": {
+      "schema": { "$ref": "#/entities/Patient" },
+      "description": "Patient demographic and administrative registration directory."
+    },
+    "/appointments/{appointmentId}": {
+      "schema": { "$ref": "#/entities/Appointment" },
+      "description": "Scheduled appointments across clinic doctors."
+    },
+    "/appointmentSlots/{slotKey}": {
+      "schema": { "$ref": "#/entities/AppointmentSlot" },
+      "description": "Atomic slot lock documents preventing double bookings."
+    },
+    "/waitlist/{entryId}": {
+      "schema": { "$ref": "#/entities/WaitlistEntry" },
+      "description": "Waiting list entries for smart appointment recovery."
+    },
+    "/familyMembers/{memberId}": {
+      "schema": { "$ref": "#/entities/FamilyMember" },
+      "description": "Family pedigree nodes (restricted from receptionists)."
+    },
+    "/geneticReports/{reportId}": {
+      "schema": { "$ref": "#/entities/GeneticReport" },
+      "description": "Genetic and lab report records (restricted from receptionists)."
+    },
+    "/consultations/{consultationId}": {
+      "schema": { "$ref": "#/entities/Consultation" },
+      "description": "Structured clinical consultation notes (restricted from receptionists)."
+    },
+    "/followUps/{taskId}": {
+      "schema": { "$ref": "#/entities/FollowUp" },
+      "description": "Follow-up task and pending investigation tracker."
+    },
+    "/notifications/{notificationId}": {
+      "schema": { "$ref": "#/entities/Notification" },
+      "description": "Multi-channel notification log."
+    },
+    "/invoices/{invoiceId}": {
+      "schema": { "$ref": "#/entities/Invoice" },
+      "description": "Clinic billing ledger (separate from clinical notes)."
+    },
+    "/auditLogs/{logId}": {
+      "schema": { "$ref": "#/entities/AuditLog" },
+      "description": "Immutable append-only audit trail."
+    }
+  }
+}

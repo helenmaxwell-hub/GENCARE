@@ -1,0 +1,6 @@
+{
+  "name": "GENCARE",
+  "description": "Advanced Clinical Genetics Management System for appointment scheduling, family pedigree analysis, genetic report management, consultations, and clinic administration in English and Urdu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

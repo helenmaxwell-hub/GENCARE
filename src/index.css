@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #102a43;
+  --color-navy-light: #1e3f5e;
+  --color-teal: #167d89;
+  --color-teal-dark: #11626c;
+  --color-teal-soft: #eaf5f4;
+  --color-canvas: #f5f7fa;
+  --color-surface: #ffffff;
+  --color-ink: #243447;
+  --color-ink-muted: #5b6b7c;
+  --color-border-hairline: #dce4ec;
+  --color-status-warn: #d97706;
+  --color-status-ok: #159b78;
+  --color-status-err: #dc2626;
+  --font-display: "Plus Jakarta Sans", "Noto Sans Arabic", system-ui, sans-serif;
+  --font-sans: "DM Sans", "Noto Sans Arabic", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #243447;
+    background-color: #f5f7fa;
+  }
+
+  html[dir="rtl"] {
+    font-family: "Noto Sans Arabic", "DM Sans", system-ui, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  html[dir="rtl"] h1,
+  html[dir="rtl"] h2,
+  html[dir="rtl"] h3,
+  html[dir="rtl"] h4 {
+    font-family: "Noto Sans Arabic", "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Smooth focus visibility for clinical accessibility */
+:focus-visible {
+  outline: 2px solid #167d89;
+  outline-offset: 2px;
+}
+
+/* Subtle custom scrollbars for data tables and pedigree canvas */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+@media print {
+  aside,
+  header,
+  .no-print {
+    display: none !important;
+  }
+  main {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+}
