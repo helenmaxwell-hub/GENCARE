@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { AuthProvider, useAuth } from './contexts/AuthContext';
 import { ErrorBoundary } from './components/ErrorBoundary';
-import { PublicClinicSite } from './components/PublicClinicSite';
+import { HmsLandingPage } from './components/HmsLandingPage';
 import { StaffLoginPage } from './components/StaffLoginPage';
 import { AppShell } from './components/AppShell';
 import { DashboardPage } from './components/DashboardPage';
@@ -16,6 +16,9 @@ import { WhatsAppIntegrationPage } from './components/WhatsAppIntegrationPage';
 import { StaffAndAuditPage } from './components/StaffAndAuditPage';
 import { ClinicSettingsPage } from './components/ClinicSettingsPage';
 import { DoctorAvailabilityPage } from './components/DoctorAvailabilityPage';
+import { LeadResearchPage } from './components/LeadResearchPage';
+import { DashboardsHubPage } from './components/DashboardsHubPage';
+import { HmsPortal } from './hms/HmsPortal';
 import { getTranslations } from './lib/i18n';
 import { getStaffRoutePath, parseStaffRoute, pushUrlPath } from './lib/routes';
 import type { NavRoute, Patient } from './types';
@@ -65,7 +68,7 @@ function WorkspaceRouter() {
   useEffect(() => {
     if (!authReady || staffSession) return;
     const matched = parseStaffRoute(window.location.pathname);
-    if (matched) {
+    if (matched && matched !== 'dashboards') {
       const loginPath = matched === 'availability' ? '/doctor' : '/admin';
       const nextUrl = `${loginPath}?next=${encodeURIComponent(getStaffRoutePath(matched))}`;
       pushUrlPath(nextUrl, true);
@@ -81,13 +84,28 @@ function WorkspaceRouter() {
     );
   }
 
+  // Standalone interconnected HMS Platform (available at /hms regardless of clinic Firebase session)
+  if (portalTarget === 'hms' || (typeof window !== 'undefined' && (window.location.pathname === '/hms' || window.location.pathname.startsWith('/hms/')))) {
+    return (
+      <HmsPortal
+        onExit={() => {
+          pushUrlPath('/');
+          setPortalTarget('public');
+        }}
+      />
+    );
+  }
+
   // Unauthenticated experience: public website with deep links (NO patient login!)
   // or separate Super Admin (/admin) and Doctor (/doctor) login portals.
   if (!staffSession) {
     if (portalTarget === 'admin_login' || portalTarget === 'doctor_login') {
       return <StaffLoginPage mode={portalTarget} />;
     }
-    return <PublicClinicSite />;
+    if (portalTarget === 'dashboards') {
+      return <DashboardsHubPage />;
+    }
+    return <HmsLandingPage />;
   }
 
   const role = staffSession.role;
@@ -113,6 +131,10 @@ function WorkspaceRouter() {
         return role === 'super_admin' ? <WhatsAppIntegrationPage /> : <DashboardPage onNavigate={navigate} />;
       case 'staff':
         return role === 'super_admin' ? <StaffAndAuditPage /> : <DashboardPage onNavigate={navigate} />;
+      case 'leads':
+        return role === 'super_admin' ? <LeadResearchPage /> : <DashboardPage onNavigate={navigate} />;
+      case 'dashboards':
+        return <DashboardsHubPage embedded onNavigateInApp={navigate} />;
       case 'settings':
         return role === 'super_admin' ? <ClinicSettingsPage /> : <DashboardPage onNavigate={navigate} />;
       default:

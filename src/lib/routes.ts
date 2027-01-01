@@ -1,8 +1,6 @@
 import type { NavRoute, PortalTarget } from '../types';
 
-export type PublicSection = 'top' | 'features' | 'coming-soon' | 'services' | 'doctors' | 'book' | 'manage' | 'contact';
-
-export const STAFF_ROUTE_PATHS: Partial<Record<NavRoute, string>> = {
+const STAFF_ROUTE_PATHS: Partial<Record<NavRoute, string>> = {
   dashboard: '/dashboard',
   appointments: '/appointments',
   patients: '/patients',
@@ -15,6 +13,8 @@ export const STAFF_ROUTE_PATHS: Partial<Record<NavRoute, string>> = {
   whatsapp: '/whatsapp',
   staff: '/staff',
   settings: '/settings',
+  leads: '/leads',
+  dashboards: '/dashboards',
 };
 
 const PATH_TO_STAFF_ROUTE: Record<string, NavRoute> = {
@@ -32,21 +32,13 @@ const PATH_TO_STAFF_ROUTE: Record<string, NavRoute> = {
   '/whatsapp': 'whatsapp',
   '/staff': 'staff',
   '/settings': 'settings',
+  '/leads': 'leads',
+  '/dashboards': 'dashboards',
+  '/hub': 'dashboards',
+  '/all-dashboards': 'dashboards',
 };
 
-const PATH_TO_PUBLIC_SECTION: Record<string, PublicSection> = {
-  '/': 'top',
-  '/features': 'features',
-  '/coming-soon': 'coming-soon',
-  '/roadmap': 'coming-soon',
-  '/services': 'services',
-  '/doctors': 'doctors',
-  '/book': 'book',
-  '/manage': 'manage',
-  '/contact': 'contact',
-};
-
-export function normalizePath(pathname: string): string {
+function normalizePath(pathname: string): string {
   const clean = pathname.toLowerCase().replace(/\/+$/, '');
   return clean || '/';
 }
@@ -64,27 +56,13 @@ export function parsePortalTarget(pathname: string, hash: string): PortalTarget 
   if (p === '/doctor' || p === '/doctor-login' || h === '#doctor' || h === '#doctor-login') {
     return 'doctor_login';
   }
+  if (p === '/hms' || p.startsWith('/hms/') || h === '#hms') {
+    return 'hms';
+  }
+  if (p === '/dashboards' || p === '/hub' || p === '/all-dashboards' || h === '#dashboards') {
+    return 'dashboards';
+  }
   return 'public';
-}
-
-export function parsePublicSection(pathname: string, hash: string): PublicSection | null {
-  const p = normalizePath(pathname);
-  if (p !== '/' && PATH_TO_PUBLIC_SECTION[p]) {
-    return PATH_TO_PUBLIC_SECTION[p];
-  }
-  const h = hash.toLowerCase().replace(/^#/, '');
-  if (
-    h === 'features' ||
-    h === 'coming-soon' ||
-    h === 'services' ||
-    h === 'doctors' ||
-    h === 'book' ||
-    h === 'manage' ||
-    h === 'contact'
-  ) {
-    return h;
-  }
-  return null;
 }
 
 export function getStaffRoutePath(route: NavRoute): string {
@@ -94,6 +72,8 @@ export function getStaffRoutePath(route: NavRoute): string {
 export function getPortalPath(target: PortalTarget): string {
   if (target === 'admin_login') return '/admin';
   if (target === 'doctor_login') return '/doctor';
+  if (target === 'dashboards') return '/dashboards';
+  if (target === 'hms') return '/hms';
   return '/';
 }
 

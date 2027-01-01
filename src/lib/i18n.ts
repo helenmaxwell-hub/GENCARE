@@ -1,6 +1,6 @@
 import type { Language } from '../types';
 
-export const TRANSLATIONS = {
+const TRANSLATIONS = {
   en: {
     brand: 'GENCARE',
     brandSubtitle: 'Clinical Genetics Management',
@@ -21,6 +21,8 @@ export const TRANSLATIONS = {
       staff: 'Doctors & Audit',
       settings: 'Clinic Settings',
       availability: 'My Availability',
+      leads: 'Lead Research',
+      dashboards: 'All Dashboards',
     },
     common: {
       signIn: 'Sign in with Google',
@@ -71,6 +73,7 @@ export const TRANSLATIONS = {
       ctaPrimary: 'Book an Appointment',
       ctaSecondary: 'Manage My Appointment',
       navFeatures: 'Features',
+      navDashboards: 'Dashboards',
       navServices: 'Services',
       navDoctors: 'Doctors',
       navBook: 'Book Visit',
@@ -199,6 +202,8 @@ export const TRANSLATIONS = {
       staff: 'ڈاکٹرز اور آڈٹ لاگ',
       settings: 'کلینک کی ترتیبات',
       availability: 'میری دستیابی',
+      leads: 'لیڈ ریسرچ اور شیٹس',
+      dashboards: 'تمام ڈیش بورڈز',
     },
     common: {
       signIn: 'گوگل کے ساتھ سائن ان کریں',
@@ -249,6 +254,7 @@ export const TRANSLATIONS = {
       ctaPrimary: 'ملاقات بک کریں',
       ctaSecondary: 'میری ملاقات دیکھیں',
       navFeatures: 'خصوصیات',
+      navDashboards: 'ڈیش بورڈز',
       navServices: 'خدمات',
       navDoctors: 'ڈاکٹرز',
       navBook: 'بکنگ',

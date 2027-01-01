@@ -3,10 +3,12 @@ import {
   BarChart3,
   Calendar,
   Clock,
+  FileSpreadsheet,
   FileText,
   GitFork,
   Globe,
   LayoutDashboard,
+  LayoutGrid,
   ListChecks,
   LogOut,
   Menu,
@@ -30,6 +32,7 @@ interface NavItem {
 
 const NAV_ITEMS: NavItem[] = [
   { route: 'dashboard', icon: LayoutDashboard, roles: ['super_admin', 'doctor'] },
+  { route: 'dashboards', icon: LayoutGrid, roles: ['super_admin', 'doctor'] },
   { route: 'appointments', icon: Calendar, roles: ['super_admin', 'doctor'] },
   { route: 'patients', icon: Users, roles: ['super_admin', 'doctor'] },
   { route: 'pedigree', icon: GitFork, roles: ['super_admin', 'doctor'] },
@@ -40,6 +43,7 @@ const NAV_ITEMS: NavItem[] = [
   { route: 'availability', icon: Clock, roles: ['doctor'] },
   { route: 'whatsapp', icon: MessageSquare, roles: ['super_admin'] },
   { route: 'staff', icon: Shield, roles: ['super_admin'] },
+  { route: 'leads', icon: FileSpreadsheet, roles: ['super_admin'] },
   { route: 'settings', icon: Settings, roles: ['super_admin'] },
 ];
 

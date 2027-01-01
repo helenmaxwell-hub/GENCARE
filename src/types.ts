@@ -8,7 +8,7 @@ export type UserRole =
 
 export type StaffRole = 'super_admin' | 'doctor';
 
-export type PortalTarget = 'public' | 'admin_login' | 'doctor_login';
+export type PortalTarget = 'public' | 'admin_login' | 'doctor_login' | 'dashboards' | 'hms';
 
 export type Language = 'en' | 'ur';
 
@@ -552,4 +552,6 @@ export type NavRoute =
   | 'whatsapp'
   | 'staff'
   | 'settings'
-  | 'availability';
+  | 'availability'
+  | 'leads'
+  | 'dashboards';

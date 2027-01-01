@@ -1,0 +1,1894 @@
+{
+  "hospitalProfile": {
+    "name": "GENCARE Multi-Specialty Hospital",
+    "logoUrl": "/gencare-logo.svg",
+    "phone": "+92 51 844 6100",
+    "email": "admin@gencare-hms.pk",
+    "address": "Blue Area Medical District, Islamabad, Pakistan",
+    "city": "Islamabad",
+    "country": "Pakistan",
+    "timezone": "Asia/Karachi",
+    "currency": "PKR",
+    "operatingHours": "24/7 Emergency & IPD · OPD Mon–Sat 09:00–17:00",
+    "branches": [
+      {
+        "id": "br_main",
+        "name": "Main Campus (Islamabad)",
+        "address": "Blue Area Medical District, Islamabad",
+        "phone": "+92 51 844 6100",
+        "active": true
+      },
+      {
+        "id": "br_rwp",
+        "name": "Rawalpindi Satellite Clinic",
+        "address": "Bahria Town Phase 4, Rawalpindi",
+        "phone": "+92 51 573 2200",
+        "active": true
+      }
+    ],
+    "pacsDicomConfigured": false,
+    "whatsappConfigured": true,
+    "updatedAt": "2027-01-01T17:40:48.634Z"
+  },
+  "departments": [
+    {
+      "id": "super_admin",
+      "code": "ADM",
+      "name": "Super Administration",
+      "category": "core",
+      "enabled": true,
+      "headName": "Hospital Director",
+      "description": "Centralized platform governance, roles, catalogs, and hospital oversight.",
+      "location": "Admin Block · L3",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "reception",
+      "code": "RCP",
+      "name": "Reception & Front Desk",
+      "category": "core",
+      "enabled": true,
+      "headName": "Sana Malik",
+      "description": "Patient registration, scheduling, walk-ins, check-in, tokens, and waiting queue.",
+      "location": "Main Lobby · GF",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "doctor",
+      "code": "DOC",
+      "name": "Doctors & OPD",
+      "category": "clinical",
+      "enabled": true,
+      "headName": "Dr. Ayesha Tariq",
+      "description": "Outpatient consultations, diagnoses, prescriptions, lab & radiology orders.",
+      "location": "OPD Wing · L1",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "nursing",
+      "code": "NUR",
+      "name": "Nursing & Patient Care",
+      "category": "clinical",
+      "enabled": true,
+      "headName": "Nurse Sara Bibi",
+      "description": "Assessments, vitals, nursing notes, care plans, medication & shift handover.",
+      "location": "All Wards",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "laboratory",
+      "code": "LAB",
+      "name": "Laboratory & Pathology",
+      "category": "diagnostic",
+      "enabled": true,
+      "headName": "Dr. Tariq Mehmood",
+      "description": "Diagnostic test catalog, sample tracking, processing, verification & approval.",
+      "location": "Diagnostics · L1",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "radiology",
+      "code": "RAD",
+      "name": "Radiology & Imaging",
+      "category": "diagnostic",
+      "enabled": true,
+      "headName": "Dr. Kamran Siddiqui",
+      "description": "X-ray, Ultrasound, CT, MRI, ECG, Echo workflows & reporting archive.",
+      "location": "Imaging Wing · GF",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "pharmacy",
+      "code": "PHM",
+      "name": "Pharmacy & Medications",
+      "category": "support",
+      "enabled": true,
+      "headName": "Ali Raza, PharmD",
+      "description": "Medicine catalog, prescriptions, batch/expiry stock, dispensing & controlled drugs.",
+      "location": "Ground Floor",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "emergency",
+      "code": "EMR",
+      "name": "Emergency Department",
+      "category": "clinical",
+      "enabled": true,
+      "headName": "Dr. Usman Farooq",
+      "description": "24/7 triage, acute care, stabilization, transfers & admissions.",
+      "location": "ER Entrance · GF",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "ipd",
+      "code": "IPD",
+      "name": "IPD & Wards",
+      "category": "clinical",
+      "enabled": true,
+      "headName": "Dr. Nadia Hussain",
+      "description": "Admissions, ward & bed allocation, doctor rounds & discharge summaries.",
+      "location": "Inpatient Tower",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "ot",
+      "code": "OTR",
+      "name": "Operation Theatre",
+      "category": "clinical",
+      "enabled": true,
+      "headName": "Dr. Bilal Ahmed",
+      "description": "Surgical scheduling, consent, safety checklist, anesthesia & recovery notes.",
+      "location": "Surgical Wing · L2",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "billing",
+      "code": "FIN",
+      "name": "Billing & Finance",
+      "category": "support",
+      "enabled": true,
+      "headName": "Farhan Iqbal",
+      "description": "Departmental invoices, receipts, payments, balances, discounts & refunds.",
+      "location": "Accounts · GF",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "inventory",
+      "code": "INV",
+      "name": "Inventory & Procurement",
+      "category": "support",
+      "enabled": true,
+      "headName": "Zainab Noor",
+      "description": "Medical/surgical supplies, equipment maintenance, suppliers & purchase orders.",
+      "location": "Stores · B1",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "hr",
+      "code": "HRM",
+      "name": "Human Resources",
+      "category": "support",
+      "enabled": true,
+      "headName": "Hira Khan",
+      "description": "Employee profiles, attendance, shifts, leaves & payroll management.",
+      "location": "Admin Block · L2",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "medical_records",
+      "code": "MRD",
+      "name": "Medical Records (MRD)",
+      "category": "support",
+      "enabled": true,
+      "headName": "Salman Haider",
+      "description": "Centralized longitudinal clinical history, reports archive & record requests.",
+      "location": "Admin Block · L1",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "cardiology",
+      "code": "CRD",
+      "name": "Cardiology",
+      "category": "specialty",
+      "enabled": true,
+      "headName": "Dr. Imran Qureshi",
+      "description": "Cardiac consultations, ECG/Echo follow-ups & procedures.",
+      "location": "Specialty Wing · L2",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "gynecology",
+      "code": "GYN",
+      "name": "Gynecology & Maternity",
+      "category": "specialty",
+      "enabled": true,
+      "headName": "Dr. Saima Tariq",
+      "description": "Antenatal tracking, pregnancy follow-ups & maternity care.",
+      "location": "Women Care · L2",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "pediatrics",
+      "code": "PED",
+      "name": "Pediatrics",
+      "category": "specialty",
+      "enabled": true,
+      "headName": "Dr. Amna Waqas",
+      "description": "Child consultations, growth records & vaccinations.",
+      "location": "Child Health · L1",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "dental",
+      "code": "DEN",
+      "name": "Dental Clinic",
+      "category": "specialty",
+      "enabled": true,
+      "headName": "Dr. Afeef Zia",
+      "description": "Dental charts, treatment plans, procedures & recalls.",
+      "location": "OPD Wing · Annex",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "physiotherapy",
+      "code": "PHY",
+      "name": "Physiotherapy & Rehab",
+      "category": "specialty",
+      "enabled": false,
+      "headName": "Unassigned",
+      "description": "Assessments, therapy plans, sessions & progress notes.",
+      "location": "Rehab Center",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "icu",
+      "code": "ICU",
+      "name": "Intensive Care Unit",
+      "category": "specialty",
+      "enabled": true,
+      "headName": "Dr. Hassan Raza",
+      "description": "Critical-care patient monitoring, observations & treatment notes.",
+      "location": "Tower · L3",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "blood_bank",
+      "code": "BLD",
+      "name": "Blood Bank",
+      "category": "specialty",
+      "enabled": false,
+      "headName": "Unassigned",
+      "description": "Donor registry, blood inventory, cross-matching & transfusion logs.",
+      "location": "Diagnostics · B1",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "dialysis",
+      "code": "DLY",
+      "name": "Dialysis Unit",
+      "category": "specialty",
+      "enabled": false,
+      "headName": "Unassigned",
+      "description": "Dialysis scheduling, session documentation & reports.",
+      "location": "Tower · L1",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "dermatology",
+      "code": "DRM",
+      "name": "Dermatology & Aesthetics",
+      "category": "specialty",
+      "enabled": false,
+      "headName": "Unassigned",
+      "description": "Skin consultations, procedures & treatment plans.",
+      "location": "OPD Wing · L2",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "ophthalmology",
+      "code": "OPH",
+      "name": "Ophthalmology",
+      "category": "specialty",
+      "enabled": false,
+      "headName": "Unassigned",
+      "description": "Eye examinations, procedures & post-op follow-ups.",
+      "location": "OPD Wing · L2",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "ent",
+      "code": "ENT",
+      "name": "ENT",
+      "category": "specialty",
+      "enabled": false,
+      "headName": "Unassigned",
+      "description": "Ear, nose & throat consultations and procedures.",
+      "location": "OPD Wing · L1",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "oncology",
+      "code": "ONC",
+      "name": "Oncology",
+      "category": "specialty",
+      "enabled": false,
+      "headName": "Unassigned",
+      "description": "Cancer-care coordination, therapy plans & follow-ups.",
+      "location": "Specialty Wing · L3",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "nutrition",
+      "code": "NUT",
+      "name": "Clinical Nutrition",
+      "category": "specialty",
+      "enabled": false,
+      "headName": "Unassigned",
+      "description": "Dietary assessments, nutrition plans & progress.",
+      "location": "OPD Wing · L1",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "ambulance",
+      "code": "AMB",
+      "name": "Ambulance & Dispatch",
+      "category": "specialty",
+      "enabled": false,
+      "headName": "Unassigned",
+      "description": "Ambulance requests, dispatch, fleet records & trip logs.",
+      "location": "ER Bay",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "cssd",
+      "code": "CSS",
+      "name": "CSSD Sterilization",
+      "category": "specialty",
+      "enabled": false,
+      "headName": "Unassigned",
+      "description": "Sterilization requests, instrument tracking & issue records.",
+      "location": "Surgical Wing · B1",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    }
+  ],
+  "roles": [
+    {
+      "key": "super_admin",
+      "label": "Super Admin",
+      "description": "Highest administrative authority across the entire connected hospital platform.",
+      "defaultDepartmentId": "super_admin",
+      "system": true,
+      "permissions": {
+        "*": [
+          "view",
+          "create",
+          "edit",
+          "delete",
+          "approve",
+          "export",
+          "manage"
+        ]
+      }
+    },
+    {
+      "key": "reception",
+      "label": "Reception Staff",
+      "description": "Patient registration, scheduling, walk-ins, check-ins, tokens, and waiting queue.",
+      "defaultDepartmentId": "reception",
+      "system": true,
+      "permissions": {
+        "dashboard": [
+          "view"
+        ],
+        "patients": [
+          "view",
+          "create",
+          "edit"
+        ],
+        "appointments": [
+          "view",
+          "create",
+          "edit"
+        ],
+        "reception": [
+          "view",
+          "create",
+          "edit",
+          "approve",
+          "export"
+        ],
+        "billing": [
+          "view",
+          "create"
+        ],
+        "notifications": [
+          "view"
+        ],
+        "reports": [
+          "view",
+          "export"
+        ]
+      }
+    },
+    {
+      "key": "doctor",
+      "label": "Doctor / Consultant",
+      "description": "Assigned consultations, diagnoses, prescriptions, lab & radiology orders, and referrals.",
+      "defaultDepartmentId": "doctor",
+      "system": true,
+      "permissions": {
+        "dashboard": [
+          "view"
+        ],
+        "patients": [
+          "view"
+        ],
+        "appointments": [
+          "view",
+          "create",
+          "edit"
+        ],
+        "doctor": [
+          "view",
+          "create",
+          "edit",
+          "approve",
+          "export"
+        ],
+        "consultations": [
+          "view",
+          "create",
+          "edit",
+          "approve",
+          "export"
+        ],
+        "prescriptions": [
+          "view",
+          "create",
+          "edit",
+          "approve",
+          "export"
+        ],
+        "lab_orders": [
+          "view",
+          "create"
+        ],
+        "radiology_orders": [
+          "view",
+          "create"
+        ],
+        "medical_records": [
+          "view"
+        ],
+        "specialty": [
+          "view",
+          "create",
+          "edit"
+        ],
+        "notifications": [
+          "view"
+        ],
+        "reports": [
+          "view",
+          "export"
+        ]
+      }
+    },
+    {
+      "key": "nursing",
+      "label": "Nursing Staff",
+      "description": "Vitals, nursing assessments, care plans, medication administration & shift handovers.",
+      "defaultDepartmentId": "nursing",
+      "system": true,
+      "permissions": {
+        "dashboard": [
+          "view"
+        ],
+        "patients": [
+          "view"
+        ],
+        "nursing": [
+          "view",
+          "create",
+          "edit"
+        ],
+        "ipd": [
+          "view"
+        ],
+        "notifications": [
+          "view"
+        ],
+        "reports": [
+          "view",
+          "export"
+        ]
+      }
+    },
+    {
+      "key": "laboratory",
+      "label": "Laboratory Staff",
+      "description": "Lab test catalog, sample collection/tracking, processing, result verification & approval.",
+      "defaultDepartmentId": "laboratory",
+      "system": true,
+      "permissions": {
+        "dashboard": [
+          "view"
+        ],
+        "patients": [
+          "view"
+        ],
+        "laboratory": [
+          "view",
+          "create",
+          "edit",
+          "approve",
+          "export"
+        ],
+        "lab_orders": [
+          "view",
+          "create",
+          "edit",
+          "approve",
+          "export"
+        ],
+        "inventory": [
+          "view",
+          "create"
+        ],
+        "billing": [
+          "view",
+          "create"
+        ],
+        "notifications": [
+          "view"
+        ],
+        "reports": [
+          "view",
+          "export"
+        ]
+      }
+    },
+    {
+      "key": "radiology",
+      "label": "Radiology Staff",
+      "description": "Imaging catalog, procedure queues, radiologist reporting, verification & approval.",
+      "defaultDepartmentId": "radiology",
+      "system": true,
+      "permissions": {
+        "dashboard": [
+          "view"
+        ],
+        "patients": [
+          "view"
+        ],
+        "radiology": [
+          "view",
+          "create",
+          "edit",
+          "approve",
+          "export"
+        ],
+        "radiology_orders": [
+          "view",
+          "create",
+          "edit",
+          "approve",
+          "export"
+        ],
+        "billing": [
+          "view",
+          "create"
+        ],
+        "notifications": [
+          "view"
+        ],
+        "reports": [
+          "view",
+          "export"
+        ]
+      }
+    },
+    {
+      "key": "pharmacy",
+      "label": "Pharmacy Staff",
+      "description": "Medicine catalog, prescriptions dispensing, batches, expiry & controlled stock.",
+      "defaultDepartmentId": "pharmacy",
+      "system": true,
+      "permissions": {
+        "dashboard": [
+          "view"
+        ],
+        "patients": [
+          "view"
+        ],
+        "pharmacy": [
+          "view",
+          "create",
+          "edit",
+          "approve",
+          "export"
+        ],
+        "prescriptions": [
+          "view",
+          "edit",
+          "approve"
+        ],
+        "inventory": [
+          "view",
+          "create",
+          "edit"
+        ],
+        "billing": [
+          "view",
+          "create"
+        ],
+        "notifications": [
+          "view"
+        ],
+        "reports": [
+          "view",
+          "export"
+        ]
+      }
+    },
+    {
+      "key": "emergency",
+      "label": "Emergency Staff",
+      "description": "Emergency triage, acute treatment, vitals, transfers & admission requests.",
+      "defaultDepartmentId": "emergency",
+      "system": true,
+      "permissions": {
+        "dashboard": [
+          "view"
+        ],
+        "patients": [
+          "view",
+          "create",
+          "edit"
+        ],
+        "emergency": [
+          "view",
+          "create",
+          "edit",
+          "approve",
+          "export"
+        ],
+        "lab_orders": [
+          "view",
+          "create"
+        ],
+        "radiology_orders": [
+          "view",
+          "create"
+        ],
+        "nursing": [
+          "view",
+          "create"
+        ],
+        "ipd": [
+          "view",
+          "create"
+        ],
+        "notifications": [
+          "view"
+        ],
+        "reports": [
+          "view",
+          "export"
+        ]
+      }
+    },
+    {
+      "key": "ipd",
+      "label": "IPD & Ward Coordinator",
+      "description": "Inpatient admissions, ward/bed management, transfers & discharge summaries.",
+      "defaultDepartmentId": "ipd",
+      "system": true,
+      "permissions": {
+        "dashboard": [
+          "view"
+        ],
+        "patients": [
+          "view"
+        ],
+        "ipd": [
+          "view",
+          "create",
+          "edit",
+          "approve",
+          "export"
+        ],
+        "nursing": [
+          "view"
+        ],
+        "billing": [
+          "view"
+        ],
+        "notifications": [
+          "view"
+        ],
+        "reports": [
+          "view",
+          "export"
+        ]
+      }
+    },
+    {
+      "key": "ot",
+      "label": "OT Manager",
+      "description": "Operation theatre rooms, surgery scheduling, checklists & surgical documentation.",
+      "defaultDepartmentId": "ot",
+      "system": true,
+      "permissions": {
+        "dashboard": [
+          "view"
+        ],
+        "patients": [
+          "view"
+        ],
+        "ot": [
+          "view",
+          "create",
+          "edit",
+          "approve",
+          "export"
+        ],
+        "inventory": [
+          "view",
+          "create"
+        ],
+        "billing": [
+          "view",
+          "create"
+        ],
+        "notifications": [
+          "view"
+        ],
+        "reports": [
+          "view",
+          "export"
+        ]
+      }
+    },
+    {
+      "key": "billing",
+      "label": "Billing & Finance Staff",
+      "description": "Departmental invoices, receipts, payments, balances, discounts & refunds.",
+      "defaultDepartmentId": "billing",
+      "system": true,
+      "permissions": {
+        "dashboard": [
+          "view"
+        ],
+        "patients": [
+          "view"
+        ],
+        "billing": [
+          "view",
+          "create",
+          "edit",
+          "approve",
+          "export",
+          "manage"
+        ],
+        "notifications": [
+          "view"
+        ],
+        "reports": [
+          "view",
+          "export"
+        ]
+      }
+    },
+    {
+      "key": "inventory",
+      "label": "Inventory & Procurement Officer",
+      "description": "Medical/surgical supplies, equipment, suppliers, POs & stock receiving.",
+      "defaultDepartmentId": "inventory",
+      "system": true,
+      "permissions": {
+        "dashboard": [
+          "view"
+        ],
+        "inventory": [
+          "view",
+          "create",
+          "edit",
+          "approve",
+          "export"
+        ],
+        "notifications": [
+          "view"
+        ],
+        "reports": [
+          "view",
+          "export"
+        ]
+      }
+    },
+    {
+      "key": "hr",
+      "label": "HR Manager",
+      "description": "Employees, attendance, shifts, leave approvals & payroll.",
+      "defaultDepartmentId": "hr",
+      "system": true,
+      "permissions": {
+        "dashboard": [
+          "view"
+        ],
+        "hr": [
+          "view",
+          "create",
+          "edit",
+          "approve",
+          "export"
+        ],
+        "notifications": [
+          "view"
+        ],
+        "reports": [
+          "view",
+          "export"
+        ]
+      }
+    },
+    {
+      "key": "medical_records",
+      "label": "Medical Records Officer",
+      "description": "Centralized clinical history, reports archive, uploads & record requests.",
+      "defaultDepartmentId": "medical_records",
+      "system": true,
+      "permissions": {
+        "dashboard": [
+          "view"
+        ],
+        "patients": [
+          "view"
+        ],
+        "medical_records": [
+          "view",
+          "create",
+          "edit",
+          "approve",
+          "export"
+        ],
+        "complaints": [
+          "view",
+          "create",
+          "edit"
+        ],
+        "notifications": [
+          "view"
+        ],
+        "reports": [
+          "view",
+          "export"
+        ]
+      }
+    }
+  ],
+  "users": [
+    {
+      "id": "usr_admin",
+      "username": "superadmin",
+      "email": "admin.demo@gencare.pk",
+      "fullName": "Super Administrator",
+      "roleKey": "super_admin",
+      "departmentId": "super_admin",
+      "designation": "System Director",
+      "phone": "+92 300 0000001",
+      "passwordSalt": "2885d2d21a2f9a6a365582c4d53b65ab",
+      "passwordHash": "6f051ed7cc7b5c44b0160fa03ce65b1322136b456c32b9c6a2c8b52805a0862b9a9801c2fcd4bc9830414db1439c215c4a0973911f5a392607f406ab6932253d",
+      "active": true,
+      "mfaEnabled": false,
+      "mustChangePassword": false,
+      "lastLoginAt": "2027-01-01T17:40:49.525Z",
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "usr_rec",
+      "username": "reception1",
+      "email": "reception1@gencare.pk",
+      "fullName": "Sana Malik",
+      "roleKey": "reception",
+      "departmentId": "reception",
+      "designation": "Front Desk Coordinator",
+      "phone": "+92 300 0000002",
+      "passwordSalt": "3fe6c0a773a6f6514786f70913c20eee",
+      "passwordHash": "e084d42049aa4eeebd6588b6e3324f95f21e2d5b0a42b97ed3840ea424215fa6acef812d814204cab8fa555fdaf9c2f151994bbbd1fe8ab8e460c746b64412a4",
+      "active": true,
+      "mfaEnabled": false,
+      "mustChangePassword": false,
+      "lastLoginAt": "2027-01-01T17:40:49.625Z",
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "usr_doc",
+      "username": "dr.ayesha",
+      "email": "dr.ayesha@gencare.pk",
+      "fullName": "Dr. Ayesha Tariq",
+      "roleKey": "doctor",
+      "departmentId": "doctor",
+      "designation": "Senior Consultant Physician",
+      "phone": "+92 300 0000003",
+      "passwordSalt": "2591aa357f030e2281b584b5f7308099",
+      "passwordHash": "9ef20f3254bd8c70129b362a7857d917adeda7514b0f917b71d9b046159a5d8942ca7c455b1a5c81dba0242b19ba626f7f42c69c57026f36461f1eaa9c2a97fa",
+      "active": true,
+      "mfaEnabled": false,
+      "mustChangePassword": false,
+      "lastLoginAt": "2027-01-01T17:40:49.687Z",
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "usr_nur",
+      "username": "nurse.sara",
+      "email": "nurse.sara@gencare.pk",
+      "fullName": "Sara Bibi, RN",
+      "roleKey": "nursing",
+      "departmentId": "nursing",
+      "designation": "Head Ward Nurse",
+      "phone": "+92 300 0000004",
+      "passwordSalt": "871e47bb03793375878580ff65aa1b2a",
+      "passwordHash": "7e1ffb0fca9e7518b99c747d9377536cb1e5f348716a39caebde5105c971ddbb439aeb5a15ffbc390fb30dc92c9ada9de9cdeb39c11e894eeb30481c67c3eb8b",
+      "active": true,
+      "mfaEnabled": false,
+      "mustChangePassword": false,
+      "lastLoginAt": "",
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "usr_lab",
+      "username": "lab.tech1",
+      "email": "lab.tech1@gencare.pk",
+      "fullName": "Tariq Mehmood",
+      "roleKey": "laboratory",
+      "departmentId": "laboratory",
+      "designation": "Lead Lab Technologist",
+      "phone": "+92 300 0000005",
+      "passwordSalt": "0547912294bcbf917ab970b81627e4ea",
+      "passwordHash": "09acad6f98a82246dce53fff07c562ccf863a81712c9c4fcd4f2a5f26986212a71127940aecf38ba49173a62c565060f08381e282ffb1eb32ceb459f33ac20f5",
+      "active": true,
+      "mfaEnabled": false,
+      "mustChangePassword": false,
+      "lastLoginAt": "2027-01-01T17:40:49.936Z",
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "usr_rad",
+      "username": "rad.tech1",
+      "email": "rad.tech1@gencare.pk",
+      "fullName": "Dr. Kamran Siddiqui",
+      "roleKey": "radiology",
+      "departmentId": "radiology",
+      "designation": "Consultant Radiologist",
+      "phone": "+92 300 0000006",
+      "passwordSalt": "0ca56e1b143d3884fc3a19718dfb7a31",
+      "passwordHash": "6dc076c622b2fe7610fa45adf3d7651cd6cb90e1cfe302dbf34142dac82d7fcb699e5eaf424ddfa4258e67a44b6ada475b168ae2d15efcc03b99830f5888ac2c",
+      "active": true,
+      "mfaEnabled": false,
+      "mustChangePassword": false,
+      "lastLoginAt": "",
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "usr_phm",
+      "username": "pharm.ali",
+      "email": "pharm.ali@gencare.pk",
+      "fullName": "Ali Raza, PharmD",
+      "roleKey": "pharmacy",
+      "departmentId": "pharmacy",
+      "designation": "Chief Pharmacist",
+      "phone": "+92 300 0000007",
+      "passwordSalt": "1e2066536d3bb2a6c798c0c1d31a274d",
+      "passwordHash": "e300b8d7ffbadf802256027aa27f5ec25783e0708957ec905ff00fab0285a295410173bfcd8c200e9151ee82393484bf39ffe1aac06697cf6e35f17c4104fa5f",
+      "active": true,
+      "mfaEnabled": false,
+      "mustChangePassword": false,
+      "lastLoginAt": "2027-01-01T17:40:49.996Z",
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "usr_er",
+      "username": "er.doc1",
+      "email": "er.doc1@gencare.pk",
+      "fullName": "Dr. Usman Farooq",
+      "roleKey": "emergency",
+      "departmentId": "emergency",
+      "designation": "Emergency Medical Officer",
+      "phone": "+92 300 0000008",
+      "passwordSalt": "44d4b4e4614609de1cb75747edf5d6d9",
+      "passwordHash": "50bb5936c5ddec88d42ca5e83a5bb918ce2b5b9ce2c3910848ac67bfa8ff48bf8770e4cc1285e44cbdb22fb5b74671d474bafb54e97d9637dba829781fc26451",
+      "active": true,
+      "mfaEnabled": false,
+      "mustChangePassword": false,
+      "lastLoginAt": "",
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "usr_ipd",
+      "username": "ipd.coord1",
+      "email": "ipd.coord1@gencare.pk",
+      "fullName": "Dr. Nadia Hussain",
+      "roleKey": "ipd",
+      "departmentId": "ipd",
+      "designation": "Inpatient Coordinator",
+      "phone": "+92 300 0000009",
+      "passwordSalt": "49e5bb04a8ee308d332693cc1c24d9de",
+      "passwordHash": "01874da3f601fcf1931e1f92a0463af11e8efc55a4a24befb8dee6822e5d99281cfdcb19f5c1eefbdd6a3ebac8074c91099651640c33e36d8cccc8f119e60251",
+      "active": true,
+      "mfaEnabled": false,
+      "mustChangePassword": false,
+      "lastLoginAt": "",
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "usr_ot",
+      "username": "ot.mgr1",
+      "email": "ot.mgr1@gencare.pk",
+      "fullName": "Dr. Bilal Ahmed",
+      "roleKey": "ot",
+      "departmentId": "ot",
+      "designation": "OT Lead Surgeon",
+      "phone": "+92 300 0000010",
+      "passwordSalt": "888e3c2786a0f1bfcc1834ea9dd49929",
+      "passwordHash": "4e12ab14f48ea6da38a5df40179254b6cfbd1ef3eab689a7e15df2313f861b83962506271d3b7e6ec9179763544c25b8f72a6bbb81e76daaef2674d6fc8986e9",
+      "active": true,
+      "mfaEnabled": false,
+      "mustChangePassword": false,
+      "lastLoginAt": "",
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "usr_fin",
+      "username": "finance1",
+      "email": "finance1@gencare.pk",
+      "fullName": "Farhan Iqbal",
+      "roleKey": "billing",
+      "departmentId": "billing",
+      "designation": "Finance Officer",
+      "phone": "+92 300 0000011",
+      "passwordSalt": "e077d9827eb27a352589aac6423d6e6d",
+      "passwordHash": "db7076f8aa77d8ba385714127ea542c835904ff75f6a5a06694535dfb4505dc2714ce8923c3c97f46a9771618c6b8aae1e715be21246d28351fee2dc4442f744",
+      "active": true,
+      "mfaEnabled": false,
+      "mustChangePassword": false,
+      "lastLoginAt": "",
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "usr_inv",
+      "username": "inv.mgr1",
+      "email": "inv.mgr1@gencare.pk",
+      "fullName": "Zainab Noor",
+      "roleKey": "inventory",
+      "departmentId": "inventory",
+      "designation": "Procurement Officer",
+      "phone": "+92 300 0000012",
+      "passwordSalt": "bed14dcfedf2b9a9bc70af2abe39a501",
+      "passwordHash": "6864ebffc65e64cc608b78bff94997f1f78baf58ebdc6655c6534cf6768e96f1ac0693c285ef3a60682509374d4697a02d2ff442d90978b4c10e36e2afa8021e",
+      "active": true,
+      "mfaEnabled": false,
+      "mustChangePassword": false,
+      "lastLoginAt": "",
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "usr_hr",
+      "username": "hr.mgr1",
+      "email": "hr.mgr1@gencare.pk",
+      "fullName": "Hira Khan",
+      "roleKey": "hr",
+      "departmentId": "hr",
+      "designation": "HR Manager",
+      "phone": "+92 300 0000013",
+      "passwordSalt": "c824f964d23dcc2a1870e8c0337fb749",
+      "passwordHash": "c9ca34b33bafe4d42f9bcde637695d11493077287ec8cf88a02ba98f5d5b16caa25edc08192e1aadb22b3da2b9472e5ade2310b68aa8869fbf82e10533fe859c",
+      "active": true,
+      "mfaEnabled": false,
+      "mustChangePassword": false,
+      "lastLoginAt": "",
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "usr_mrd",
+      "username": "mrd.off1",
+      "email": "mrd.off1@gencare.pk",
+      "fullName": "Salman Haider",
+      "roleKey": "medical_records",
+      "departmentId": "medical_records",
+      "designation": "Medical Records Officer",
+      "phone": "+92 300 0000014",
+      "passwordSalt": "11040eae739397bc31753cf60f8600bd",
+      "passwordHash": "fb8ae549c26c311f76cae63bfdad29fe179f95e4aec6ca68322cfa72e6edd82cc7dd0c8dde29229f90ef6f43d72663db62b0d39019438dec058a4ef914aa14c6",
+      "active": true,
+      "mfaEnabled": false,
+      "mustChangePassword": false,
+      "lastLoginAt": "",
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    }
+  ],
+  "catalogServices": [
+    {
+      "id": "cs_1",
+      "code": "OPD-GEN",
+      "name": "General Specialist Consultation",
+      "departmentId": "doctor",
+      "price": 3500
+    },
+    {
+      "id": "cs_2",
+      "code": "OPD-FU",
+      "name": "Follow-up Consultation",
+      "departmentId": "doctor",
+      "price": 2000
+    },
+    {
+      "id": "cs_3",
+      "code": "ER-TRI",
+      "name": "Emergency Triage & Assessment",
+      "departmentId": "emergency",
+      "price": 2500
+    },
+    {
+      "id": "cs_4",
+      "code": "DEN-CHK",
+      "name": "Dental Evaluation & Charting",
+      "departmentId": "dental",
+      "price": 2500
+    }
+  ],
+  "catalogDiagnoses": [
+    {
+      "id": "dx_1",
+      "code": "I10",
+      "label": "Essential Hypertension",
+      "category": "Cardiology"
+    },
+    {
+      "id": "dx_2",
+      "code": "E11",
+      "label": "Type 2 Diabetes Mellitus",
+      "category": "Endocrine"
+    },
+    {
+      "id": "dx_3",
+      "code": "J06.9",
+      "label": "Acute Upper Respiratory Infection",
+      "category": "General"
+    },
+    {
+      "id": "dx_4",
+      "code": "D56.1",
+      "label": "Beta Thalassemia Trait/Review",
+      "category": "Hematology"
+    }
+  ],
+  "catalogOtProcedures": [
+    {
+      "id": "ot_p1",
+      "code": "SUR-APP",
+      "name": "Laparoscopic Appendectomy",
+      "specialty": "General Surgery",
+      "fee": 65000
+    },
+    {
+      "id": "ot_p2",
+      "code": "SUR-CSEC",
+      "name": "Elective Cesarean Section",
+      "specialty": "Gynecology",
+      "fee": 85000
+    },
+    {
+      "id": "ot_p3",
+      "code": "SUR-CAT",
+      "name": "Phaco Cataract Extraction",
+      "specialty": "Ophthalmology",
+      "fee": 45000
+    }
+  ],
+  "catalogDesignations": [
+    {
+      "id": "dsg_1",
+      "title": "Senior Consultant",
+      "departmentId": "doctor"
+    },
+    {
+      "id": "dsg_2",
+      "title": "Registered Nurse (RN)",
+      "departmentId": "nursing"
+    },
+    {
+      "id": "dsg_3",
+      "title": "Lab Technologist",
+      "departmentId": "laboratory"
+    },
+    {
+      "id": "dsg_4",
+      "title": "Clinical Pharmacist",
+      "departmentId": "pharmacy"
+    },
+    {
+      "id": "dsg_5",
+      "title": "Reception Coordinator",
+      "departmentId": "reception"
+    }
+  ],
+  "labCatalog": [
+    {
+      "id": "lt_cbc",
+      "code": "LAB-CBC",
+      "name": "Complete Blood Count (CBC)",
+      "category": "Hematology",
+      "specimenType": "EDTA Whole Blood",
+      "collectionInstructions": "2–3 mL venous blood, invert gently.",
+      "method": "Automated Hematology Analyzer",
+      "resultFormat": "Numeric",
+      "unit": "g/dL (Hb)",
+      "referenceRange": "12.0–17.0",
+      "turnaroundTime": "4 hours",
+      "price": 1200,
+      "requiresVerification": true,
+      "active": true
+    },
+    {
+      "id": "lt_hba1c",
+      "code": "LAB-A1C",
+      "name": "HbA1c (Glycated Hemoglobin)",
+      "category": "Biochemistry",
+      "specimenType": "EDTA Whole Blood",
+      "collectionInstructions": "No fasting required.",
+      "method": "HPLC",
+      "resultFormat": "Numeric",
+      "unit": "%",
+      "referenceRange": "4.0–5.6",
+      "turnaroundTime": "6 hours",
+      "price": 2200,
+      "requiresVerification": true,
+      "active": true
+    },
+    {
+      "id": "lt_lft",
+      "code": "LAB-LFT",
+      "name": "Liver Function Tests (LFTs)",
+      "category": "Biochemistry",
+      "specimenType": "Serum (Clot Activator)",
+      "collectionInstructions": "3 mL serum, avoid hemolysis.",
+      "method": "Photometric Chemistry",
+      "resultFormat": "Text",
+      "unit": "Panel",
+      "referenceRange": "ALT < 40 U/L; Bilirubin < 1.2 mg/dL",
+      "turnaroundTime": "6 hours",
+      "price": 2400,
+      "requiresVerification": true,
+      "active": true
+    }
+  ],
+  "imagingCatalog": [
+    {
+      "id": "img_xr",
+      "code": "RAD-CXR",
+      "name": "Chest X-Ray (PA View)",
+      "modality": "X-ray",
+      "prepInstructions": "Remove metallic accessories.",
+      "turnaroundTime": "2 hours",
+      "price": 1800,
+      "active": true
+    },
+    {
+      "id": "img_us",
+      "code": "RAD-USA",
+      "name": "Ultrasound Abdomen & Pelvis",
+      "modality": "Ultrasound",
+      "prepInstructions": "Full bladder preferred; 4 hr light fast.",
+      "turnaroundTime": "2 hours",
+      "price": 3200,
+      "active": true
+    },
+    {
+      "id": "img_ct",
+      "code": "RAD-CTB",
+      "name": "CT Brain (Plain)",
+      "modality": "CT Scan",
+      "prepInstructions": "Remove earrings/clips; verify pregnancy status.",
+      "turnaroundTime": "4 hours",
+      "price": 9500,
+      "active": true
+    },
+    {
+      "id": "img_mri",
+      "code": "RAD-MRIL",
+      "name": "MRI Lumbar Spine",
+      "modality": "MRI",
+      "prepInstructions": "Complete metallic/implant safety screening.",
+      "turnaroundTime": "24 hours",
+      "price": 18500,
+      "active": true
+    },
+    {
+      "id": "img_ecg",
+      "code": "RAD-ECG",
+      "name": "12-Lead ECG",
+      "modality": "ECG",
+      "prepInstructions": "Rest quietly for 5 minutes prior.",
+      "turnaroundTime": "30 mins",
+      "price": 1200,
+      "active": true
+    },
+    {
+      "id": "img_echo",
+      "code": "RAD-ECH",
+      "name": "2D Echocardiography",
+      "modality": "Echocardiography",
+      "prepInstructions": "No special fasting required.",
+      "turnaroundTime": "2 hours",
+      "price": 6500,
+      "active": true
+    }
+  ],
+  "medicines": [
+    {
+      "id": "med_1",
+      "code": "MED-PAR500",
+      "genericName": "Paracetamol",
+      "brandName": "Panadol",
+      "category": "Analgesic",
+      "strength": "500 mg",
+      "dosageForm": "Tablet",
+      "route": "Oral",
+      "manufacturer": "Haleon",
+      "batchNumber": "PN-2604A",
+      "expiryDate": "2028-04-30",
+      "purchasePrice": 3,
+      "salePrice": 5,
+      "stockQty": 420,
+      "reorderLevel": 100,
+      "controlled": false,
+      "active": true
+    },
+    {
+      "id": "med_2",
+      "code": "MED-AMX500",
+      "genericName": "Amoxicillin / Clavulanate",
+      "brandName": "Augmentin",
+      "category": "Antibiotic",
+      "strength": "625 mg",
+      "dosageForm": "Tablet",
+      "route": "Oral",
+      "manufacturer": "GSK",
+      "batchNumber": "AG-2611C",
+      "expiryDate": "2027-11-30",
+      "purchasePrice": 42,
+      "salePrice": 58,
+      "stockQty": 38,
+      "reorderLevel": 50,
+      "controlled": false,
+      "active": true
+    },
+    {
+      "id": "med_3",
+      "code": "MED-MOR10",
+      "genericName": "Morphine Sulfate",
+      "brandName": "Morphin-IV",
+      "category": "Controlled Opioid",
+      "strength": "10 mg/mL",
+      "dosageForm": "Ampoule",
+      "route": "IV/IM",
+      "manufacturer": "PharmaCare",
+      "batchNumber": "MR-2609X",
+      "expiryDate": "2027-09-15",
+      "purchasePrice": 220,
+      "salePrice": 350,
+      "stockQty": 18,
+      "reorderLevel": 15,
+      "controlled": true,
+      "active": true
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "sup_1",
+      "name": "Margalla Pharma Distributors",
+      "category": "Medicines",
+      "contactPerson": "Imran Shah",
+      "phone": "+92 51 224 1190",
+      "email": "orders@margallapharma.pk"
+    },
+    {
+      "id": "sup_2",
+      "name": "Potohar Medical Supplies",
+      "category": "Surgical & Lab",
+      "contactPerson": "Noman Ali",
+      "phone": "+92 51 442 8820",
+      "email": "sales@potoharmed.pk"
+    }
+  ],
+  "wards": [
+    {
+      "id": "wrd_med",
+      "name": "Medical Ward A",
+      "departmentId": "ipd",
+      "floor": "Floor 2",
+      "beds": [
+        {
+          "id": "bed_a1",
+          "number": "A-101",
+          "type": "General",
+          "dailyRate": 5000,
+          "status": "Occupied",
+          "patientId": "pat_1",
+          "patientName": "Ahmed Raza"
+        },
+        {
+          "id": "bed_a2",
+          "number": "A-102",
+          "type": "General",
+          "dailyRate": 5000,
+          "status": "Available",
+          "patientId": "",
+          "patientName": ""
+        },
+        {
+          "id": "bed_a3",
+          "number": "A-103",
+          "type": "Private",
+          "dailyRate": 12000,
+          "status": "Available",
+          "patientId": "",
+          "patientName": ""
+        }
+      ]
+    },
+    {
+      "id": "wrd_icu",
+      "name": "Intensive Care Unit (ICU)",
+      "departmentId": "icu",
+      "floor": "Floor 3",
+      "beds": [
+        {
+          "id": "bed_i1",
+          "number": "ICU-01",
+          "type": "ICU",
+          "dailyRate": 25000,
+          "status": "Available",
+          "patientId": "",
+          "patientName": ""
+        },
+        {
+          "id": "bed_i2",
+          "number": "ICU-02",
+          "type": "ICU",
+          "dailyRate": 25000,
+          "status": "Maintenance",
+          "patientId": "",
+          "patientName": ""
+        }
+      ]
+    }
+  ],
+  "patients": [
+    {
+      "id": "pat_1",
+      "mrn": "HMS-2027-1001",
+      "fullName": "Ahmed Raza",
+      "cnicOrId": "61101-1234567-1",
+      "dateOfBirth": "1984-06-12",
+      "gender": "Male",
+      "phone": "+92 300 5551101",
+      "email": "ahmed.raza@example.pk",
+      "address": "F-10/2, Islamabad",
+      "bloodGroup": "B+",
+      "allergies": "None reported",
+      "emergencyContact": "Fatima Raza (+92 300 5551102)",
+      "status": "Admitted",
+      "registeredBy": "Sana Malik",
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    },
+    {
+      "id": "pat_2",
+      "mrn": "HMS-2027-1002",
+      "fullName": "Mariam Tariq",
+      "cnicOrId": "61101-7654321-2",
+      "dateOfBirth": "1993-11-03",
+      "gender": "Female",
+      "phone": "+92 321 5552204",
+      "email": "mariam.t@example.pk",
+      "address": "Bahria Town Phase 4, Rawalpindi",
+      "bloodGroup": "O+",
+      "allergies": "Penicillin (mild rash)",
+      "emergencyContact": "Usman Tariq (+92 321 5552205)",
+      "status": "Active",
+      "registeredBy": "Sana Malik",
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "apt_1",
+      "tokenNumber": "T-101",
+      "patientId": "pat_2",
+      "patientName": "Mariam Tariq",
+      "departmentId": "doctor",
+      "departmentName": "Doctors & OPD",
+      "doctorId": "usr_doc",
+      "doctorName": "Dr. Ayesha Tariq",
+      "visitType": "OPD",
+      "date": "2027-01-01",
+      "time": "10:30",
+      "status": "Waiting",
+      "referralTo": "",
+      "notes": "Routine follow-up and blood sugar review",
+      "fee": 3500,
+      "createdBy": "Sana Malik",
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    }
+  ],
+  "consultations": [],
+  "prescriptions": [],
+  "labOrders": [
+    {
+      "id": "lo_1",
+      "orderNumber": "LAB-1001",
+      "patientId": "pat_1",
+      "patientName": "Ahmed Raza",
+      "doctorId": "usr_doc",
+      "doctorName": "Dr. Ayesha Tariq",
+      "departmentId": "ipd",
+      "testId": "lt_cbc",
+      "testCode": "LAB-CBC",
+      "testName": "Complete Blood Count (CBC)",
+      "specimenType": "EDTA Whole Blood",
+      "sampleId": "SMP-1001",
+      "priority": "Urgent",
+      "status": "Sample Collected",
+      "rejectionReason": "",
+      "resultValue": "",
+      "unit": "g/dL (Hb)",
+      "referenceRange": "12.0–17.0",
+      "qcNote": "",
+      "verifiedBy": "",
+      "approvedBy": "",
+      "price": 1200,
+      "billed": true,
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    }
+  ],
+  "radiologyOrders": [
+    {
+      "id": "ro_1",
+      "orderNumber": "RAD-1001",
+      "patientId": "pat_1",
+      "patientName": "Ahmed Raza",
+      "doctorId": "usr_doc",
+      "doctorName": "Dr. Ayesha Tariq",
+      "procedureId": "img_xr",
+      "modality": "X-ray",
+      "procedureName": "Chest X-Ray (PA View)",
+      "scheduledDate": "2027-01-01",
+      "prepInstructions": "Remove metallic accessories.",
+      "assignedRadiologist": "Dr. Kamran Siddiqui",
+      "status": "Requested",
+      "reportText": "",
+      "verifiedBy": "",
+      "approvedBy": "",
+      "price": 1800,
+      "billed": true,
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    }
+  ],
+  "nursingRecords": [
+    {
+      "id": "nr_1",
+      "patientId": "pat_1",
+      "patientName": "Ahmed Raza",
+      "nurseId": "usr_nur",
+      "nurseName": "Sara Bibi, RN",
+      "recordType": "Vital Signs",
+      "wardBed": "Medical Ward A / A-101",
+      "bp": "128/82",
+      "temperature": "98.8°F",
+      "pulse": "78",
+      "spo2": "98%",
+      "shift": "Morning",
+      "status": "Completed",
+      "notes": "Patient comfortable; awaiting morning CBC report.",
+      "createdAt": "2027-01-01T17:40:48.634Z"
+    }
+  ],
+  "emergencyCases": [],
+  "admissions": [
+    {
+      "id": "adm_1",
+      "admissionNumber": "ADM-1001",
+      "patientId": "pat_1",
+      "patientName": "Ahmed Raza",
+      "wardId": "wrd_med",
+      "wardName": "Medical Ward A",
+      "bedId": "bed_a1",
+      "bedNumber": "A-101",
+      "admittingDoctor": "Dr. Ayesha Tariq",
+      "reason": "Observation for febrile illness and hydration support",
+      "status": "Admitted",
+      "roundsNotes": "Morning rounds completed. Stable.",
+      "dailyProgress": "Oral intake improving.",
+      "treatmentSummary": "IV fluids & symptomatic care.",
+      "dischargeSummary": "",
+      "admittedAt": "2027-01-01T17:40:48.634Z",
+      "dischargedAt": ""
+    }
+  ],
+  "otBookings": [],
+  "invoices": [
+    {
+      "id": "inv_1",
+      "invoiceNumber": "INV-1001",
+      "patientId": "pat_1",
+      "patientName": "Ahmed Raza",
+      "department": "IPD & Diagnostics",
+      "items": [
+        {
+          "description": "Complete Blood Count (CBC)",
+          "qty": 1,
+          "unitPrice": 1200,
+          "total": 1200
+        },
+        {
+          "description": "Chest X-Ray (PA View)",
+          "qty": 1,
+          "unitPrice": 1800,
+          "total": 1800
+        }
+      ],
+      "discount": 0,
+      "total": 3000,
+      "paid": 1500,
+      "balance": 1500,
+      "status": "Partial",
+      "payments": [
+        {
+          "id": "pay_1",
+          "amount": 1500,
+          "method": "Cash",
+          "date": "2027-01-01",
+          "receivedBy": "Farhan Iqbal"
+        }
+      ],
+      "refundAmount": 0,
+      "refundReason": "",
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "updatedAt": "2027-01-01T17:40:48.634Z"
+    }
+  ],
+  "inventoryItems": [
+    {
+      "id": "itm_1",
+      "sku": "SUP-GLV",
+      "name": "Nitrile Examination Gloves (Box)",
+      "category": "Medical Supply",
+      "quantity": 14,
+      "unit": "Box",
+      "reorderLevel": 20,
+      "supplierName": "Potohar Medical Supplies",
+      "location": "Central Store",
+      "maintenanceDue": "",
+      "status": "Low Stock"
+    },
+    {
+      "id": "itm_2",
+      "sku": "EQP-MON1",
+      "name": "Multiparameter Patient Monitor",
+      "category": "Equipment",
+      "quantity": 6,
+      "unit": "Unit",
+      "reorderLevel": 2,
+      "supplierName": "Potohar Medical Supplies",
+      "location": "ICU / Ward A",
+      "maintenanceDue": "2027-03-15",
+      "status": "In Stock"
+    }
+  ],
+  "purchaseOrders": [],
+  "hrEmployees": [
+    {
+      "id": "emp_1",
+      "employeeCode": "EMP-101",
+      "fullName": "Dr. Ayesha Tariq",
+      "designation": "Senior Consultant",
+      "departmentId": "doctor",
+      "phone": "+92 300 0000003",
+      "email": "dr.ayesha@gencare.pk",
+      "shift": "Morning",
+      "baseSalary": 320000,
+      "status": "Active",
+      "joinedDate": "2025-01-10"
+    },
+    {
+      "id": "emp_2",
+      "employeeCode": "EMP-102",
+      "fullName": "Sara Bibi, RN",
+      "designation": "Registered Nurse (RN)",
+      "departmentId": "nursing",
+      "phone": "+92 300 0000004",
+      "email": "nurse.sara@gencare.pk",
+      "shift": "Morning",
+      "baseSalary": 95000,
+      "status": "Active",
+      "joinedDate": "2025-03-01"
+    }
+  ],
+  "hrAttendance": [],
+  "hrLeaves": [],
+  "hrPayroll": [],
+  "specialtyRecords": [
+    {
+      "id": "sp_1",
+      "departmentId": "cardiology",
+      "patientId": "pat_1",
+      "patientName": "Ahmed Raza",
+      "recordType": "ECG Follow-up",
+      "title": "Baseline Cardiac Review",
+      "summary": "Normal sinus rhythm noted; routine annual check scheduled.",
+      "followUpDate": "",
+      "status": "Completed",
+      "createdBy": "Dr. Ayesha Tariq",
+      "createdAt": "2027-01-01T17:40:48.634Z"
+    }
+  ],
+  "customForms": [
+    {
+      "id": "frm_1",
+      "title": "Pre-Procedure Patient Consent Form",
+      "departmentId": "ot",
+      "description": "Configurable consent checklist for outpatient or surgical procedures.",
+      "requiresApproval": true,
+      "active": true,
+      "fields": [
+        {
+          "name": "procedureName",
+          "label": "Procedure Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "allergiesConfirmed",
+          "label": "Allergies Reviewed",
+          "type": "checkbox",
+          "required": true
+        },
+        {
+          "name": "risksExplained",
+          "label": "Risks & Alternatives Explained",
+          "type": "checkbox",
+          "required": true
+        },
+        {
+          "name": "notes",
+          "label": "Special Notes",
+          "type": "textarea",
+          "required": false
+        }
+      ],
+      "createdBy": "Super Administrator",
+      "createdAt": "2027-01-01T17:40:48.634Z"
+    }
+  ],
+  "formSubmissions": [],
+  "notifications": [
+    {
+      "id": "ntf_1",
+      "targetDepartmentId": "pharmacy",
+      "title": "Low stock alert: Augmentin 625 mg",
+      "message": "Current quantity (38) is below reorder level (50).",
+      "severity": "warning",
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "readBy": []
+    },
+    {
+      "id": "ntf_2",
+      "targetDepartmentId": "laboratory",
+      "title": "Urgent CBC awaiting processing",
+      "message": "Order LAB-1001 for Ahmed Raza (Medical Ward A) has sample collected.",
+      "severity": "urgent",
+      "createdAt": "2027-01-01T17:40:48.634Z",
+      "readBy": []
+    }
+  ],
+  "complaints": [],
+  "auditLogs": [
+    {
+      "id": "aud_50c92873a4",
+      "actorId": "usr_phm",
+      "actorName": "Ali Raza, PharmD",
+      "actorRole": "pharmacy",
+      "action": "login",
+      "resource": "auth",
+      "resourceId": "usr_phm",
+      "summary": "Signed in as pharm.ali (pharmacy).",
+      "timestamp": "2027-01-01T17:40:49.996Z"
+    },
+    {
+      "id": "aud_dfeb36d105",
+      "actorId": "usr_lab",
+      "actorName": "Tariq Mehmood",
+      "actorRole": "laboratory",
+      "action": "login",
+      "resource": "auth",
+      "resourceId": "usr_lab",
+      "summary": "Signed in as lab.tech1 (laboratory).",
+      "timestamp": "2027-01-01T17:40:49.936Z"
+    },
+    {
+      "id": "aud_8b50f01a66",
+      "actorId": "usr_doc",
+      "actorName": "Dr. Ayesha Tariq",
+      "actorRole": "doctor",
+      "action": "login",
+      "resource": "auth",
+      "resourceId": "usr_doc",
+      "summary": "Signed in as dr.ayesha (doctor).",
+      "timestamp": "2027-01-01T17:40:49.687Z"
+    },
+    {
+      "id": "aud_28789b56ad",
+      "actorId": "usr_rec",
+      "actorName": "Sana Malik",
+      "actorRole": "reception",
+      "action": "login",
+      "resource": "auth",
+      "resourceId": "usr_rec",
+      "summary": "Signed in as reception1 (reception).",
+      "timestamp": "2027-01-01T17:40:49.625Z"
+    },
+    {
+      "id": "aud_5d2305ba30",
+      "actorId": "usr_admin",
+      "actorName": "Super Administrator",
+      "actorRole": "super_admin",
+      "action": "login",
+      "resource": "auth",
+      "resourceId": "usr_admin",
+      "summary": "Signed in as superadmin (super_admin).",
+      "timestamp": "2027-01-01T17:40:49.525Z"
+    },
+    {
+      "id": "aud_init",
+      "actorId": "system",
+      "actorName": "System Setup",
+      "actorRole": "super_admin",
+      "action": "hms_initialized",
+      "resource": "platform",
+      "resourceId": "hms",
+      "summary": "Initialized interconnected HMS database with departments, catalogs, and individual RBAC accounts.",
+      "timestamp": "2027-01-01T17:40:48.634Z"
+    }
+  ],
+  "counters": {
+    "mrn": 1002,
+    "token": 101,
+    "lab": 1001,
+    "rad": 1001,
+    "er": 1000,
+    "adm": 1001,
+    "ot": 1000,
+    "inv": 1001,
+    "po": 1000
+  }
+}

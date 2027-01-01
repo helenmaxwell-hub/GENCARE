@@ -24,6 +24,7 @@ import {
   type DoctorProfile,
   type PublicAppointment,
 } from './server/store.ts';
+import { registerHmsRoutes } from './server/hmsRoutes.ts';
 
 const PORT = Number(process.env.PORT || 3000);
 const IS_PROD = process.env.NODE_ENV === 'production';
@@ -1276,6 +1277,9 @@ async function startServer() {
       res.status(500).json({ error: 'Unable to process administrative query.' });
     }
   });
+
+  // Interconnected Multi-Department HMS Platform API
+  registerHmsRoutes(app);
 
   // Ensure unmatched API routes always return JSON 404 instead of SPA HTML
   app.use('/api', (_req: Request, res: Response) => {
